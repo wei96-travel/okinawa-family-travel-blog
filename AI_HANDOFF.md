@@ -1,8 +1,10 @@
 # Okinawa Family Notes Live Handoff
 
-## 2026-12-02 福岡實拍照片補進既有文章（Claude Code；wei96 核可發布）
+## 2026-12-02 福岡實拍照片補進既有文章（Claude Code；已發布，認領已釋出）
 
-- Active owner：Claude Code。認領 `content/blog/fukuoka-family-attractions-guide.md`、`content/blog/fukuoka-family-4-days-itinerary.md`、`content/blog/fukuoka-first-time-family-stay-guide.md`、新增 `public/images/articles/fukuoka-real-photos/` 與本段交接；12/2 起再加機場文 `fukuoka-airport-international-family-transfer.md`（wei96 指示自 Codex 移交，見本段最後一點）。不修改共用元件或工作區其他未提交變更。
+- **已發布**：commit `3b12e91` 推送 `origin/main`。正式站驗證 13 頁（新美食文、福岡 6 篇、沖繩 4 篇、OTS、英文兒童座椅）：HTTP 200、canonical 正確、390px scrollWidth 390、圖片 0 失效、文內連結全開新分頁、無星號／內部備註／重複標題；`/blog/fukuoka-family-food-guide` 已在 sitemap（lastmod 2026-12-02）。Search Console 未送索引（Claude Code 無法自動送出，見下方 2026-09 紀錄），由 sitemap 讓 Google 自然發現；要加快可請 wei96 手動送一次新文章網址。
+- 待補：紅精靈地磚照片（等 wei96 說明拍攝地點）；大砲拉麵是哪間分店、孩子實際反應，有資料可再補進美食文。
+- 原 Active owner：Claude Code（已釋出）。認領 `content/blog/fukuoka-family-attractions-guide.md`、`content/blog/fukuoka-family-4-days-itinerary.md`、`content/blog/fukuoka-first-time-family-stay-guide.md`、新增 `public/images/articles/fukuoka-real-photos/` 與本段交接；12/2 起再加機場文 `fukuoka-airport-international-family-transfer.md`（wei96 指示自 Codex 移交，見本段最後一點）。不修改共用元件或工作區其他未提交變更。
 - 來源：wei96 於 2026-12-02 提供 iCloud 福岡相簿 19 張（EXIF 已清除，無日期與 GPS）。原檔放在被忽略的 `tmp/fukuoka-icloud-2026-12-02/`，repo 為公開，只提交放進文章的照片。
 - 完成後先給手機畫面，取得明確發布確認前不提交、不推送。
 - 2026-12-02 已改完、待 wei96 審閱（未提交）：景點文在麵包超人段後加「順路去櫛田神社看裝飾山笠」小節與山笠實拍；行程文第 1 天加豚骨拉麵實拍、第 2 天加「下雨或孩子還小改排博多川端」與站內連結；住宿區域文訂房清單加冰箱／微波爐／洗衣機一項與小廚房實拍。三篇文末「不是實住心得」改成標明哪張是本站實拍；`updated` 未改。櫛田神社資訊（除 6 月外全年展示、7 月 1 日換新、七隈線櫛田神社前站步行約 2 分鐘）依 VISIT FUKUOKA 與福岡市博多區頁面，12/2 查核。
