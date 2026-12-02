@@ -1,5 +1,24 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-02 福岡實拍照片補進既有文章（Claude Code；wei96 核可發布）
+
+- Active owner：Claude Code。認領 `content/blog/fukuoka-family-attractions-guide.md`、`content/blog/fukuoka-family-4-days-itinerary.md`、`content/blog/fukuoka-first-time-family-stay-guide.md`、新增 `public/images/articles/fukuoka-real-photos/` 與本段交接；12/2 起再加機場文 `fukuoka-airport-international-family-transfer.md`（wei96 指示自 Codex 移交，見本段最後一點）。不修改共用元件或工作區其他未提交變更。
+- 來源：wei96 於 2026-12-02 提供 iCloud 福岡相簿 19 張（EXIF 已清除，無日期與 GPS）。原檔放在被忽略的 `tmp/fukuoka-icloud-2026-12-02/`，repo 為公開，只提交放進文章的照片。
+- 完成後先給手機畫面，取得明確發布確認前不提交、不推送。
+- 2026-12-02 已改完、待 wei96 審閱（未提交）：景點文在麵包超人段後加「順路去櫛田神社看裝飾山笠」小節與山笠實拍；行程文第 1 天加豚骨拉麵實拍、第 2 天加「下雨或孩子還小改排博多川端」與站內連結；住宿區域文訂房清單加冰箱／微波爐／洗衣機一項與小廚房實拍。三篇文末「不是實住心得」改成標明哪張是本站實拍；`updated` 未改。櫛田神社資訊（除 6 月外全年展示、7 月 1 日換新、七隈線櫛田神社前站步行約 2 分鐘）依 VISIT FUKUOKA 與福岡市博多區頁面，12/2 查核。
+- 檢查：`npm run build` 通過、`content:audit:strict` 0 個重大問題且三篇無提醒；390px 實測三頁 scrollWidth 390、新照片載入、文內連結都開新分頁。手機預覽圖在 `100_Todo/projects/2026-12-02_福岡實拍預覽/`（不提交）。照片輸出 1200～1400px JPG、已無 EXIF；櫛田神社正殿照有清楚路人正臉，未使用。
+- 發現的既有問題（未處理）：站上 Markdown 不處理 `*斜體*`，美麗海、古宇利、美國村與福岡塔等頁面的圖說線上會顯示星號，福岡塔還與 title 圖說重複。圖說要寫在圖片 title 才會變成 figcaption。
+- 第二輪（wei96：「最好都是都能用到」）：認領再加新草稿 `100_Todo/drafts/articles/2026-12-02_fukuoka-family-food-guide.md` 與 `public/images/articles/fukuoka-family-food-guide/`。景點文櫛田神社段再加正殿（只裁上半部建築，避開路人）與「靈泉鶴之井戶」（現場告示牌：2016 年 9 月起停止提供參拜者飲用）；行程文第 1 天加機場國際線實拍與機場交通文站內連結（沒動 Codex 的機場文）；住宿區域文加房間實拍。
+- 新草稿「福岡親子吃什麼」：12 張實拍（大砲拉麵店面與碗、麺屋いしヰ 兩張、治一郎、FUK COFFEE 兩張、Qu'il fait bon 兩張、山笠、豚骨拉麵封面）。已核對：Qu'il fait bon 官網（天神 2-4-11、11:00–18:00、咖啡區 LO 17:00、不接受座位預約、客滿 90 分鐘、無專用停車場、12/26–2/28 甘王塔 ¥2,340〜）、麺屋いしヰ TableCheck（博多站前 3-9-5、距博多站約 450 m、招牌菜）。未能核對：大砲拉麵官網 taiho.net 拒絕連線、治一郎官網未找到、FUK COFFEE 官網 403，文中只寫照片可見內容與「博多站一帶／祇園町一帶有店」，未寫營業時間與價格。治一郎照片已裁掉背景店員。草稿未放進 `content/blog/`（該資料夾的檔案會直接上線）；預覽時暫放、截圖後已移除並重建。
+- 19 張使用情況：用 17 張。未用：紅精靈地磚（查不到拍攝地點，待 wei96 說明）、第二張小廚房（與已用那張幾乎相同）。
+- 第二輪檢查：build 通過、strict 0 重大問題、4 篇無提醒；390px 與 500px 實測 4 頁無橫向溢位、文內連結都開新分頁、17 個圖檔 HTTP 200。預覽圖已更新在同一資料夾。
+- 發布前依 AI_COLLABORATION 規則需 Codex 第二審；commit 時 `AI_HANDOFF.md` 只能用 `git apply --cached` 暫存本段，工作區另有他人未提交的交接段落。`content/image-sizes.json` 由 build 產生，需一併提交。
+- 2026-12-02 移交：wei96 指示「有掛 Codex 的先轉交 Claude Code 處理」。Codex 的福岡認領只有機場文（11/14 已發布於 `77cfed0`，工作區無未提交改動），改由 Claude Code 認領 `content/blog/fukuoka-airport-international-family-transfer.md`。線上頁文末露出內部備註「將依上方研究完成完整正文…未經明確發布確認不得移入正式文章目錄」，已刪；frontmatter 殘留的 `status: "draft - pending user approval"` 已刪；內文第一行 `# 標題` 線上被顯示成「# 福岡機場…」字樣，已刪（頁面標題本來就有）；開頭加國際線航廈實拍；三個口吻提醒（兩個「不是 A 而是 B」、一個說教腔）已改寫，build 後該篇無提醒、390px 不左右滑、照片載入。另發現 `ots-rental-car-typhoon-guide.md` 第 12 行同樣有 `# 標題` 殘留，不在本次範圍、未處理。Codex 的研究筆記 `research/fukuoka-airport-international-family-transfer-2026-11-14.md` 未動。
+- 2026-12-02 發布核可：wei96 明說「不用給 Codex 看，你再檢查所有的，該刪的刪、該改的改，沒問題就推」。因此本輪**沒有 Codex 第二審**，由 Claude Code 全面複查後發布。
+- 複查後修正：美食文改放正式位置 `content/blog/fukuoka-family-food-guide.md`（草稿檔已刪）。大砲拉麵改依 TableCheck 寫天神今泉店（天神南站 168 m），刪掉查不到的「博多也有」與「久留米起家」；治一郎補官網兩間店（JR 博多シティ店：博多デイトス いっぴん通り 1F，中央剪票口 1 分；大丸福岡天神店本館 B2）；FUK COFFEE 依るるぶ寫祇園町 6-22、櫛田神社前站步行約 1 分，標籤改說「做成機票的樣子」；照片看不出烏龍麵冷熱，刪掉「冷烏龍麵／不燙口」；左側限定塔讀價目牌是「すももと桃のプリンアラモードタルト」，不是桃子塔，兩款店舗限定塔外帶含稅都是 ¥1,530；大砲拉麵碗照裁掉上方人影。外部連結 12 個全部 HTTP 200。
+- 全站順手修正（線上會露出符號）：7 篇的 `*星號圖說*` 移進圖片 title 後刪掉（美麗海、古宇利、美國村、北部一日遊、福岡行程、福岡住宿區域、福岡飯店比較；飯店比較的「不是飯店實景」一併保留）；`ots-rental-car-typhoon-guide.md` 刪內文重複的 `# 標題`；景點文 5 條 `<https://…>` 改成文字連結；`okinawa-child-sick-injured-guide.md` 4 處粗體內含程式碼格式（線上顯示 `**…#7119**`）改成純文字；英文兒童座椅文 2 處 `*yōji…*` 斜體星號移除。建置後掃描全站 81 個文章頁，已無未轉換的 `*`、`**`、`#`、`<https`、`](`。
+- 檢查：`npm run build` 通過（120 頁、0 個重大問題，35 個口吻提醒皆為既有）；390px 實測 13 頁 scrollWidth 390、圖片無失效、文內連結全開新分頁、每頁一個 h1。`content/image-sizes.json` 提交時排除他人未提交的 `okinawa-december-family-cover.png` 一筆。
+
 ## 2026-09-27 瀨長島親子攻略草稿中（Codex）
 
 - Active owner：Codex。只認領新增檔案 `research/senaga-island-family-2026-09-27.md`、`100_Todo/drafts/articles/2026-09-27_senaga-island-family-guide.md` 與本段交接；不修改其他工作階段的 Neo Park、第二品牌或電子報檔案。

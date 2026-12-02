@@ -36,9 +36,7 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 博多最大的優勢在於交通節奏容易掌握。第一晚先住博多，隔天再開始跑市區或近郊，通常比一落地就趕去較遠的住宿區輕鬆。
 
-![博多碼頭與海港景觀](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-hakata-wharf-2025.jpg "圖庫圖名：Hakata Wharf（2025）。Photograph(s) provided by Fukuoka City。")
-
-*Photograph(s) provided by Fukuoka City。圖庫圖名：Hakata Wharf（2025）。*
+![博多碼頭與海港景觀](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-hakata-wharf-2025.jpg "Photograph(s) provided by Fukuoka City。圖庫圖名：Hakata Wharf（2025）。")
 
 挑飯店時不要只看「博多站附近」四個字。要再看清楚從車站哪個出口走過去、是否需要穿地下街，以及推車或大行李實際走起來會不會繞。
 
@@ -66,9 +64,7 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 - 不追求每天晚上都在天神或博多附近活動。
 - 願意用較多一點移動，換取較安靜的海濱氛圍。
 
-![夜間點燈的福岡塔](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg "圖庫圖名：Fukuoka Tower（2025）。Photograph(s) provided by Fukuoka City。")
-
-*Photograph(s) provided by Fukuoka City。圖庫圖名：Fukuoka Tower（2025）。*
+![夜間點燈的福岡塔](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg "Photograph(s) provided by Fukuoka City。圖庫圖名：Fukuoka Tower（2025）。")
 
 ## 3 到 4 晚怎麼安排比較不容易累？
 
@@ -102,7 +98,12 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 - 是否能安排相鄰房、家庭房或可加床房型。
 - 從車站到飯店的最後一段路好不好走。
 - 早餐、洗衣與附近便利商店是否符合行程節奏。
+- 想自己熱牛奶、冰副食品，或在房內洗孩子的衣服：房內有沒有冰箱、微波爐、洗衣機或小廚房。
 - 取消條件與孩子入住規定是否清楚。
+
+![公寓式住宿的小廚房，有冰箱、微波爐、爐台、流理台與洗衣機](/images/articles/fukuoka-real-photos/fukuoka-apartment-kitchen.jpg "福岡一間公寓式住宿的小廚房，有冰箱、微波爐、爐台，左下是房內洗衣機。本站實拍；設備依住宿與房型而異，訂房前看房型說明。")
+
+![公寓式住宿的房間，一張雙人床、小圓桌和兩張椅子](/images/articles/fukuoka-real-photos/fukuoka-apartment-bedroom.jpg "福岡一間公寓式住宿的房間，一張雙人床配小圓桌。本站實拍；大人帶孩子同床前，先確認床寬與同床年齡規定。")
 
 這篇先幫你選住宿區。接著可用上方的飯店比較文，依入住日期、孩子年齡與所需房型查看可訂選項，不必把不同需求硬塞成同一個排名。
 
@@ -112,4 +113,4 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 - 福岡機場、博多與天神的官方交通資訊：[福岡市交通介紹](https://www.city.fukuoka.lg.jp/shicho/koho/shisei/060.html)
 - 三張圖片的下載與使用規範：[FUKUOKA SHOWCASE](https://showcase.city.fukuoka.lg.jp/en/attention.html)
 
-最後查核：2026 年 10 月 28 日。本文不是實住心得；車站出口、飯店設施、兒童規定與交通班次會變動，訂房前請再以實際地址和官方公告確認。
+最後查核：2026 年 10 月 28 日。本文的住宿區域建議不是實住心得，小廚房與房間照片為本站實拍；車站出口、飯店設施、兒童規定與交通班次會變動，訂房前請再以實際地址和官方公告確認。

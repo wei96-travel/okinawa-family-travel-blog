@@ -25,9 +25,7 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 | 想把購物、吃飯和市區活動放在同一區 | Solaria Nishitetsu Hotel Fukuoka | 直結西鐵福岡（天神）站，有三人、四人與和洋式房型可先比較。 |
 | 行程重點是福岡塔、巨蛋或海邊，想要較大的家庭房 | Hilton Fukuoka Sea Hawk | 有兩房配置的家庭套房，官方標示可住 1 至 5 人。 |
 
-![福岡市區住宿選擇的情境圖：樂水園入口旁的步道](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-rakusuien-garden-2025.jpg "圖庫圖名：Rakusuien Garden（2025）。Photograph(s) provided by Fukuoka City。")
-
-*Photograph(s) provided by Fukuoka City。圖庫圖名：Rakusuien Garden（2025）。這是福岡市可使用的地區情境照，不是下列飯店實景。*
+![福岡市區住宿選擇的情境圖：樂水園入口旁的步道](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-rakusuien-garden-2025.jpg "Photograph(s) provided by Fukuoka City。圖庫圖名：Rakusuien Garden（2025）。這是福岡市可使用的地區情境照，不是下列飯店實景。")
 
 ## 1. 抵達日與離境日想少走一點：Hotel Nikko Fukuoka
 
@@ -70,9 +68,7 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 這間比較適合「住宿本身也是行程的一段」的家庭，而不是只想每天最方便回天神購物的人。住百道換來的是海濱與巨蛋一帶的便利，代價則是進出市中心時要把公車、地鐵或計程車時間一起算進去。
 
-![夜間點燈的福岡塔](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg "圖庫圖名：Fukuoka Tower（2025）。Photograph(s) provided by Fukuoka City。")
-
-*Photograph(s) provided by Fukuoka City。圖庫圖名：Fukuoka Tower（2025）。這是百道周邊的地區情境照，不是飯店實景。*
+![夜間點燈的福岡塔](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg "Photograph(s) provided by Fukuoka City。圖庫圖名：Fukuoka Tower（2025）。這是百道周邊的地區情境照，不是飯店實景。")
 
 **適合這樣訂的人**
 

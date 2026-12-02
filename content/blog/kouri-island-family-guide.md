@@ -61,9 +61,7 @@ coverLicenseUrl: "https://unsplash.com/license"
 
 古宇利島在沖繩本島北部，行政上屬於今歸仁村。最有名的畫面，就是開車經過古宇利大橋，兩邊都是海。
 
-![從古宇利島高處望向古宇利大橋與海面](/images/articles/kouri-island-family-guide/kouri-bridge-view.jpg)
-
-*從古宇利島望向古宇利大橋。本站實拍。*
+![從古宇利島高處望向古宇利大橋與海面](/images/articles/kouri-island-family-guide/kouri-bridge-view.jpg "從古宇利島望向古宇利大橋。本站實拍。")
 
 依照今歸仁村觀光協會的介紹，古宇利大橋連接名護市屋我地島和古宇利島，全長約 1,960 公尺，2005 年開通。也就是說，這座小島不用搭船，自駕就能直接開上去。
 
@@ -75,9 +73,7 @@ coverLicenseUrl: "https://unsplash.com/license"
 
 古宇利大橋是很多人想去古宇利島的主因。開上橋那一段，海景很漂亮，小孩也比較容易有「哇，我們在海上開車」的感覺。
 
-![古宇利島觀景空間內的羅盤裝置與海景](/images/articles/kouri-island-family-guide/kouri-viewpoint-compass.jpg)
-
-*古宇利島上的觀景空間與海景。本站實拍。*
+![古宇利島觀景空間內的羅盤裝置與海景](/images/articles/kouri-island-family-guide/kouri-viewpoint-compass.jpg "古宇利島上的觀景空間與海景。本站實拍。")
 
 不過要提醒一下：駕駛的人就好好開車，不要邊開邊拍。真的想拍照，可以找合適的停車點或觀景點再下車。帶小孩旅行，照片少一張沒關係，安全和心情比較重要。
 

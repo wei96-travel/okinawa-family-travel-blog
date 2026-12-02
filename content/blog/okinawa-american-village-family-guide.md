@@ -23,13 +23,9 @@ coverCreditText: "本站 AI 生成情境示意圖"
 
 2026 年 Seaport Chatan Carnival 的固定場次在 7 到 9 月，10 月 2、9、16、23、30 日只是遇到延期時才會使用的備用日。這一輪日期已結束，**11 月的行程不要因為預期固定煙火而特地留到晚上**。之後若有單次活動或臨時施放，仍以北谷町觀光協會的當期公告與 Instagram 為準；官方列出的施放時間通常是晚上 20:00、約 3 分鐘。
 
-![美國村海邊夜空中的金色煙火，海面映出光影](/images/articles/okinawa-october-family-guide/american-village-fireworks-main.jpg "美國村海邊煙火。活動日期與施放狀況請以當期公告為準。")
+![美國村海邊夜空中的金色煙火，海面映出光影](/images/articles/okinawa-october-family-guide/american-village-fireworks-main.jpg "美國村海邊煙火。本站實拍；活動日期與施放狀況請以當期公告為準。")
 
-*美國村海邊煙火。本站實拍；活動日期與施放狀況請以當期公告為準。*
-
-![從沙灘望向美國村海邊的煙火與海面倒影](/images/articles/okinawa-october-family-guide/american-village-fireworks-beach.jpg "美國村海邊煙火與海面倒影。")
-
-*美國村海邊煙火與海面倒影。本站實拍。*
+![從沙灘望向美國村海邊的煙火與海面倒影](/images/articles/okinawa-october-family-guide/american-village-fireworks-beach.jpg "美國村海邊煙火與海面倒影。本站實拍。")
 
 開車的家庭，北谷町美濱公共停車場平常免費，但清晨 6:00 到 8:00 閉門；活動日也可能提早停止新車進入。若傍晚想看夕陽或煙火，先預留備案：北谷 Fisherina 第 1 公共停車場前兩小時免費，當日最高 400 日圓，且 24 小時開放。
 

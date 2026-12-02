@@ -66,9 +66,7 @@ coverLicenseUrl: "https://unsplash.com/license"
 
 美麗海水族館位在海洋博公園裡，周邊還有海豚劇場、海龜館、海牛館、翡翠海灘和兒童遊具區。這些不一定每個都要去，但它們會影響你停留多久。
 
-![美麗海水族館黑潮之海水槽內的鯨鯊與魚群](/images/articles/churaumi-aquarium-family-time/churaumi-kuroshio-whale-shark.jpg)
-
-*美麗海水族館「黑潮之海」水槽。本站實拍。*
+![美麗海水族館黑潮之海水槽內的鯨鯊與魚群](/images/articles/churaumi-aquarium-family-time/churaumi-kuroshio-whale-shark.jpg "美麗海水族館「黑潮之海」水槽。本站實拍。")
 
 家庭旅行很常發生一件事：大人以為孩子會最愛巨大水槽，結果孩子反而在戶外區、商店或休息區停最久。
 
@@ -121,9 +119,7 @@ coverLicenseUrl: "https://unsplash.com/license"
 4. 孩子還有體力，再走戶外區或周邊設施。
 5. 不硬撐到最後，保留回程精神。
 
-![美麗海水族館黑潮之海水槽與參觀人群](/images/articles/churaumi-aquarium-family-time/churaumi-kuroshio-wide-view.jpg)
-
-*美麗海水族館「黑潮之海」水槽。本站實拍。*
+![美麗海水族館黑潮之海水槽與參觀人群](/images/articles/churaumi-aquarium-family-time/churaumi-kuroshio-wide-view.jpg "美麗海水族館「黑潮之海」水槽。本站實拍。")
 
 家庭旅行常常累在「都來了就順便」。沖繩北部距離遠，順便太多，回程就會很累。
 

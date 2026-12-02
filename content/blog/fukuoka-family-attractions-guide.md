@@ -40,6 +40,20 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 不適合的情況是孩子對角色已經沒興趣，或全家更想看福岡市區與戶外景色。這時候不必因為它很有名就硬排。
 
+### 看完還有體力：順路去櫛田神社看裝飾山笠
+
+博多 Riverain 和櫛田神社同在博多川端一帶，中間有川端商店街相連。孩子看完麵包超人還有精神，可以順路走過去看看。
+
+櫛田神社除了 6 月以外，全年都能看到高大的裝飾山笠，每年 7 月 1 日換成新主題。搭地鐵七隈線到櫛田神社前站，步行約 2 分鐘。
+
+![櫛田神社境內高大的裝飾山笠，兩側是綠樹與「奉納 山笠」看板](/images/articles/fukuoka-real-photos/kushida-shrine-kazari-yamakasa.jpg "櫛田神社境內的裝飾山笠。本站實拍；除 6 月外全年展示，每年 7 月 1 日換新主題。")
+
+這一站不用排很久，看完山笠、到正殿前參拜，再看看境內的鶴雕像就好，適合放在博物館前後當順路行程，不必另外排成半天。
+
+![櫛田神社正殿的屋頂、注連繩與燈籠，背景是藍天和綠樹](/images/articles/fukuoka-real-photos/kushida-shrine-main-hall.jpg "櫛田神社正殿。本站實拍。")
+
+![櫛田神社「靈泉鶴之井戶」的銅鶴雕像、石砌水池與說明木牌](/images/articles/fukuoka-real-photos/kushida-shrine-crane-well.jpg "櫛田神社的「靈泉鶴之井戶」。本站實拍；現場告示牌寫明，自 2016 年 9 月起已停止提供參拜者飲用。")
+
 ## 2. 想走戶外、看動物：福岡市動植物園
 
 福岡市動植物園適合把「動物」和「散步」放在同一天。園方目前公告一般開園時間為 9:00 到 17:00，最後入園 16:30；中學生以下免費。週一通常休園，遇到國定假日則順延，實際仍以當日公告為準。
@@ -103,10 +117,11 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 ## 資料來源與更新時間
 
-- 福岡市動植物園：<https://zoo.city.fukuoka.lg.jp/general/>
-- 福岡麵包超人兒童博物館：<https://www.fukuoka-anpanman.jp/>
-- teamLab Forest Fukuoka：<https://art.team-lab.cn/jp/e/forest/>
-- BOSS E・ZO FUKUOKA 當日時間表：<https://e-zofukuoka.com/schedule/>
-- 海之中道海洋世界：<https://marine-world.jp/general-guide/hours/>
+- 福岡市動植物園：[福岡市動植物園官方網站](https://zoo.city.fukuoka.lg.jp/general/)
+- 福岡麵包超人兒童博物館：[福岡麵包超人兒童博物館官方網站](https://www.fukuoka-anpanman.jp/)
+- teamLab Forest Fukuoka：[teamLab Forest 官方網站](https://art.team-lab.cn/jp/e/forest/)
+- BOSS E・ZO FUKUOKA 當日時間表：[BOSS E・ZO FUKUOKA 官方時間表](https://e-zofukuoka.com/schedule/)
+- 海之中道海洋世界：[海之中道海洋世界官方網站](https://marine-world.jp/general-guide/hours/)
+- 櫛田神社的裝飾山笠展示期間與交通：[VISIT FUKUOKA 櫛田神社介紹](https://www.crossroadfukuoka.jp/tw/articles/kushidashrine)、[福岡市博多區櫛田神社介紹](https://www.city.fukuoka.lg.jp/hakataku/t-shinko/luw/kushida.html)
 
-最後查核：2026 年 10 月 29 日。本文不是實際到訪心得；景點的休館日、票價、最後入場與活動內容可能調整，出發前請再看各官方公告。
+最後查核：2026 年 10 月 29 日；櫛田神社段落查核於 2026 年 12 月 2 日。本文四個主要景點不是實際到訪心得，櫛田神社照片為本站實拍；景點的休館日、票價、最後入場與活動內容可能調整，出發前請再看各官方公告。

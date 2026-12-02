@@ -29,7 +29,13 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 落地、進市區、辦入住、吃晚餐就夠了。不要把第一天排成景點日；班機延誤、入境、拿行李和孩子適應新環境，都可能吃掉預想外的時間。
 
+![福岡機場國際線航廈外觀，屋頂上有「福岡空港国際線」字樣](/images/articles/fukuoka-real-photos/fukuoka-airport-international-terminal.jpg "福岡機場國際線航廈。本站實拍；這裡沒有直接連地鐵站，進市區前先決定搭直達公車，或轉免費接駁車到國內線搭地鐵。")
+
+[國際線到博多、天神怎麼走：公車、地鐵、計程車比較](/blog/fukuoka-airport-international-family-transfer)
+
 住博多，就在車站周邊把晚餐和採買處理好；住天神，就把第一晚留給附近散步與吃飯。明天才是正式行程。
+
+![木桌上兩碗豚骨拉麵，湯頭乳白，上面有叉燒、溏心蛋與海苔](/images/articles/fukuoka-real-photos/fukuoka-tonkotsu-ramen.jpg "福岡的豚骨拉麵。本站實拍；第一晚在住宿附近找一間吃就好，不必為了名店跨區排隊。")
 
 ## 第 2 天：選一個市區主行程，下午留給孩子
 
@@ -37,13 +43,15 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 如果不想排動物園，可以把上午留給大濠公園周邊，下午回天神吃飯、逛街或回飯店休息。一天只抓一個主點，晚餐才不會變成趕時間。
 
+遇到下雨或孩子還小，可以改排博多川端一帶：麵包超人兒童博物館在室內，看完再順路去櫛田神社看裝飾山笠，兩處都不用跨區移動。
+
+[看麵包超人博物館和櫛田神社怎麼排在同一天](/blog/fukuoka-family-attractions-guide)
+
 ## 第 3 天：把海邊安排成一整個區域
 
 百道適合和福岡塔放在同一天，不要上午在博多、下午才趕去海邊。福岡塔官方建議參觀時間約 45 分鐘；博物館若是下雨或孩子需要室內安排，也能作為同區備案。
 
-![夜間點燈的福岡塔](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg "圖庫圖名：Fukuoka Tower（2025）。Photograph(s) provided by Fukuoka City。")
-
-*Photograph(s) provided by Fukuoka City。圖庫圖名：Fukuoka Tower（2025）。*
+![夜間點燈的福岡塔](/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg "Photograph(s) provided by Fukuoka City。圖庫圖名：Fukuoka Tower（2025）。")
 
 這天把移動集中在同一區就夠了。天氣好就多留一點海邊時間；下雨就把行程收進博物館或提早回市區。
 
@@ -72,4 +80,4 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 - 福岡市博物館開放時間與交通：[福岡市博物館](https://museum.city.fukuoka.jp/tc/access.html)
 - 圖片使用規範：[FUKUOKA SHOWCASE](https://showcase.city.fukuoka.lg.jp/en/attention.html)
 
-最後查核：2026 年 10 月 29 日。本文不是實住心得；景點開放日、特展、交通與孩子入場規則可能調整，出發前請再看各官方公告。
+最後查核：2026 年 10 月 29 日。本文行程建議不是實住心得，機場與拉麵照片為本站實拍；景點開放日、特展、交通與孩子入場規則可能調整，出發前請再看各官方公告。

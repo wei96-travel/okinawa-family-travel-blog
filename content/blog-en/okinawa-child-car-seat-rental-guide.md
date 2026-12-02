@@ -30,7 +30,7 @@ This guide gives you the size ranges four companies actually publish, and a mess
 
 ## What Japanese law actually says
 
-Japan's road traffic law states that a driver must not drive while carrying a child under six who is not using a child restraint. The official term is 幼児用補助装置 (*yōji-yō hosoku sōchi*), a child restraint device, and 幼児 (*yōji*) means a child under six.
+Japan's road traffic law states that a driver must not drive while carrying a child under six who is not using a child restraint. The official term is 幼児用補助装置 (yōji-yō hosoku sōchi), a child restraint device, and 幼児 (yōji) means a child under six.
 
 Limited exceptions exist, mainly where a medical condition makes restraint use unsuitable for treatment, plus other circumstances defined by ordinance.
 
