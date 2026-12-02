@@ -2,7 +2,7 @@
 
 ## 2026-12-02 福岡實拍照片補進既有文章（Claude Code；已發布，認領已釋出）
 
-- **已發布**：commit `3b12e91` 推送 `origin/main`。正式站驗證 13 頁（新美食文、福岡 6 篇、沖繩 4 篇、OTS、英文兒童座椅）：HTTP 200、canonical 正確、390px scrollWidth 390、圖片 0 失效、文內連結全開新分頁、無星號／內部備註／重複標題；`/blog/fukuoka-family-food-guide` 已在 sitemap（lastmod 2026-12-02）。Search Console 未送索引（Claude Code 無法自動送出，見下方 2026-09 紀錄），由 sitemap 讓 Google 自然發現；要加快可請 wei96 手動送一次新文章網址。
+- **已發布**：commit `3b12e91` 推送 `origin/main`。正式站驗證 13 頁（新美食文、福岡 6 篇、沖繩 4 篇、OTS、英文兒童座椅）：HTTP 200、canonical 正確、390px scrollWidth 390、圖片 0 失效、文內連結全開新分頁、無星號／內部備註／重複標題；`/blog/fukuoka-family-food-guide` 已在 sitemap（lastmod 2026-12-02）。Search Console：2026-12-02 已由 Claude Code 用 Claude in Chrome 對 `/blog/fukuoka-family-food-guide` 送出一次「要求建立索引」，畫面顯示「已要求建立索引」（送出前狀態：網址不在 Google 服務中）。**可行做法**：開 `https://search.google.com/search-console?resource_id=sc-domain%3Aokinawafamilynotes.com` → 點右上放大鏡 → 用 computer `type` 輸入完整網址 → Enter → 等結果出現後點「要求建立索引」→ 等約 30 秒。直接開 `/search-console/inspect?...` 深層連結會 404，不要用。舊紀錄的「Claude 無法送出」已不適用此做法。
 - 待補：紅精靈地磚照片（等 wei96 說明拍攝地點）；大砲拉麵是哪間分店、孩子實際反應，有資料可再補進美食文。
 - 原 Active owner：Claude Code（已釋出）。認領 `content/blog/fukuoka-family-attractions-guide.md`、`content/blog/fukuoka-family-4-days-itinerary.md`、`content/blog/fukuoka-first-time-family-stay-guide.md`、新增 `public/images/articles/fukuoka-real-photos/` 與本段交接；12/2 起再加機場文 `fukuoka-airport-international-family-transfer.md`（wei96 指示自 Codex 移交，見本段最後一點）。不修改共用元件或工作區其他未提交變更。
 - 來源：wei96 於 2026-12-02 提供 iCloud 福岡相簿 19 張（EXIF 已清除，無日期與 GPS）。原檔放在被忽略的 `tmp/fukuoka-icloud-2026-12-02/`，repo 為公開，只提交放進文章的照片。
