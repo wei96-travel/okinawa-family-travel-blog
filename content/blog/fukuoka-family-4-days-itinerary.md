@@ -2,6 +2,7 @@
 title: "福岡親子 4 天 3 夜怎麼排？第一次自由行先留白，比塞滿景點更輕鬆"
 description: "第一次帶孩子去福岡自由行，4 天 3 夜怎麼排才不會太趕？從抵達日、市區主行程、百道海邊到離境日，整理一個可依天氣調整的親子節奏。"
 date: "2026-10-29"
+updated: "2026-12-02"
 category: "日本親子旅行"
 tags: ["福岡親子", "福岡自由行", "福岡行程", "福岡 4 天 3 夜", "福岡住宿"]
 coverImage: "/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-hakata-port-tower-2025.jpg"

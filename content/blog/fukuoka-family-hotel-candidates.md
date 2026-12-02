@@ -2,6 +2,7 @@
 title: "福岡親子住宿怎麼訂？博多、天神、百道 3 間候選先這樣選"
 description: "第一次帶孩子去福岡，不要先看飯店排名。依抵達時間、市區行程或海邊安排，整理博多 Hotel Nikko、天神 Solaria、百道 Hilton 三間可先比較的親子住宿候選。"
 date: "2026-10-28"
+updated: "2026-12-02"
 category: "日本親子旅行"
 tags: ["福岡親子住宿", "福岡飯店", "博多住宿", "天神住宿", "百道住宿"]
 coverImage: "/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tenjin-area-2025.jpg"

@@ -2,6 +2,7 @@
 title: "福岡機場國際線帶小孩怎麼到博多、天神？公車、地鐵、計程車這樣選"
 description: "從台灣抵達福岡國際線後，不能直接搭地鐵。整理帶孩子與行李到博多、天神時，直達公車、免費接駁轉地鐵與計程車怎麼選。"
 date: "2026-11-14"
+updated: "2026-12-02"
 category: "日本親子旅行"
 tags: ["福岡機場", "福岡親子", "福岡機場到博多", "福岡機場到天神", "福岡自由行交通"]
 coverImage: "/images/articles/fukuoka-airport-international-family-transfer/fukuoka-airport-international-family-cover.jpg"

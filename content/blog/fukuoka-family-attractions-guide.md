@@ -2,6 +2,7 @@
 title: "福岡親子景點怎麼選？第一次自由行先用這 4 個方向排，不必一天跑很多地方"
 description: "第一次帶孩子去福岡，親子景點怎麼挑才不會太趕？從室內放電、動植物園、百道到水族館，先依孩子狀態與天氣選一個方向安排。"
 date: "2026-10-29"
+updated: "2026-12-02"
 category: "日本親子旅行"
 tags: ["福岡親子", "福岡親子景點", "福岡自由行", "福岡室內景點", "福岡水族館"]
 coverImage: "/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg"

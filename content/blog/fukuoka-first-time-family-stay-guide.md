@@ -2,6 +2,7 @@
 title: "福岡親子住宿住哪區？第一次自由行選博多、天神還是百道"
 description: "第一次帶孩子去福岡自由行，住博多、天神還是百道？用抵達時間、市區行程與海邊景點先選住宿區，並列出訂房前應確認的房型與孩子入住條件。"
 date: "2026-10-28"
+updated: "2026-12-02"
 category: "日本親子旅行"
 tags: ["福岡親子", "福岡住宿", "博多住宿", "天神住宿", "百道住宿"]
 coverImage: "/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-rakusuien-garden-2025.jpg"
