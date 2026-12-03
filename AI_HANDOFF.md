@@ -1,6 +1,6 @@
 # Okinawa Family Notes Live Handoff
 
-## 2026-12-04 OTS 個資事件：租車相關 8 篇補更新說明（Claude Code；已發布，認領已釋出）
+## 2026-12-04 OTS 個資事件：租車相關 7 篇補更新說明（中文 6、英文 1）（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。認領 `okinawa-rental-car-family-guide`、`ots-rental-car-typhoon-guide`、`okinawa-car-seat-rental-guide`、`okinawa-rental-car-insurance-noc-guide`、`okinawa-rental-car-pickup-return-guide`、`okinawa-typhoon-family-travel-guide`、英文 `okinawa-child-car-seat-rental-guide` 與本段交接。`okinawa-rental-car-family-guide` 原由 Codex 11/15 認領（Trip.com 點擊頁轉換，已於 `0b3588a` 發布、工作區無改動），依 wei96「有掛 Codex 的先轉交 Claude Code」接手；Trip.com 追蹤連結與 CTA 位置未動。
 - 事實：OTS 官網公告（所有頁面目前都導向此公告）——10/20 16:30 起暫停新預約；11/13 起以專用表單受理 2026/11/14～2027/5/31 出發，填表後由專人寄信確認；10/20 前訂單照原內容；已訂客戶窗口 `otsrc.change@otsinfo.co.jp`。沖繩時報 11/14 報導：預約網站顧客個資外洩、11/13 恢復租車新預約。外洩人數（二手資料稱最多約 73 萬人）與「營業時間外出車是否暫停」無法從一手來源確認，文章未寫外洩人數。
