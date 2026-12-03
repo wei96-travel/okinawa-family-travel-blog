@@ -1,5 +1,12 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-04 OTS 個資事件：租車相關 8 篇補更新說明（Claude Code；已發布，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。認領 `okinawa-rental-car-family-guide`、`ots-rental-car-typhoon-guide`、`okinawa-car-seat-rental-guide`、`okinawa-rental-car-insurance-noc-guide`、`okinawa-rental-car-pickup-return-guide`、`okinawa-typhoon-family-travel-guide`、英文 `okinawa-child-car-seat-rental-guide` 與本段交接。`okinawa-rental-car-family-guide` 原由 Codex 11/15 認領（Trip.com 點擊頁轉換，已於 `0b3588a` 發布、工作區無改動），依 wei96「有掛 Codex 的先轉交 Claude Code」接手；Trip.com 追蹤連結與 CTA 位置未動。
+- 事實：OTS 官網公告（所有頁面目前都導向此公告）——10/20 16:30 起暫停新預約；11/13 起以專用表單受理 2026/11/14～2027/5/31 出發，填表後由專人寄信確認；10/20 前訂單照原內容；已訂客戶窗口 `otsrc.change@otsinfo.co.jp`。沖繩時報 11/14 報導：預約網站顧客個資外洩、11/13 恢復租車新預約。外洩人數（二手資料稱最多約 73 萬人）與「營業時間外出車是否暫停」無法從一手來源確認，文章未寫外洩人數。
+- 改法：不刪事件前查到的 OTS 規則（座椅、保險、取消費、接駁時間），在第一次引用處加 `> **2026 年 12 月補充：**` 說明框並加公告來源；`updated` 改 2026-12-04。租車比較文另改寫：不再斷言「晚班機只有 OTS 能當天取車」，改成申請時先確認時間外取車、確認不了就第一晚住那霸或機場附近隔天取車；「直接線上預約」改成表單申請等確認信。OTS 颱風文開頭加已訂客戶窗口。
+- 建置 0 重大問題；390px 不左右滑；說明框顯示為一般引用框（不是合作按鈕）。
+
 ## 2026-12-04 GEO：三篇舊文改成「先給答案」開頭（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。認領 `content/blog/okinawa-whale-watching-family-guide.md`、`content/blog/okinawa-last-day-family-plan.md`、`content/blog/okinawa-naha-rainy-indoor-decision-guide.md` 與本段交接；不動 Codex 的賞鯨草稿、聯盟連結、共用元件或工作區其他未提交改動。

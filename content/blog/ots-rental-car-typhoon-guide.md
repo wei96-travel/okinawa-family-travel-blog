@@ -2,6 +2,7 @@
 title: "2026 OTS 租車遇到颱風怎麼辦？取消、取車與延後還車先做這 4 件事"
 description: "OTS 租車碰上沖繩颱風時，什麼情況適用一般取消規則？航班取消、無法取車或延後還車該先聯絡誰？用官方條款整理親子自駕的處理順序。"
 date: "2026-10-01"
+updated: "2026-12-04"
 category: "租車交通"
 tags: ["OTS 租車", "沖繩颱風", "沖繩租車", "沖繩親子自駕"]
 coverImage: "/images/articles/ots-rental-car-typhoon-guide/ots-typhoon-hotel-shelter.png"
@@ -12,6 +13,8 @@ coverCaption: "本站 AI 自製情境圖：颱風影響租車時，先確認安�
 沖繩遇到颱風時，班機、飯店和租車往往同時有變化。已經訂了 OTS 的人要先記住：**還沒出發、已經取車、以及根本無法取車，是三種不同狀況，不適用同一套處理方式。**
 
 這篇只整理 OTS 租車的處理順序。當日航班、道路、營業所接駁與是否停業，還是要以 OTS、航空公司和那霸機場的即時公告為準。
+
+> **2026 年 12 月更新：** OTS 的經營公司沖繩 Tourist 在 2026 年 10 月公布預約網站的顧客個資外洩，10 月 20 日 16:30 起暫停新預約，11 月 13 日起改用專用表單受理新預約。10 月 20 日以前的訂單照原內容使用；已訂客戶的變更與詢問，官網公告列的窗口是 `otsrc.change@otsinfo.co.jp`。OTS 官網其他頁面目前都導向這則公告，下文的取消費用與條款是 2026 年 10 月 1 日查核的內容，處理前請以訂單確認信與 OTS 回覆為準。
 
 ## 先看結論：你現在是哪一種狀況？
 
@@ -129,10 +132,11 @@ OTS 的取消與條款頁面都提醒，若無法在契約時間還車，必須�
 
 ## 資料來源與查核時間
 
+- [OTS 租車：恢復受理新預約的公告](https://www.otsinternational.jp/otsrentacar/cn/notes/notice/)
 - [OTS Rent-a-car：取消費用與聯絡方式](https://www.otsinternational.jp/otsrentacar/en/rule/cancel/)
 - [OTS Rent-a-car：租車條款](https://www.otsinternational.jp/otsrentacar/en/rule/stipulation/)
 - [OTS Rent-a-car：沖繩服務據點與租車諮詢](https://www.otsinternational.jp/otsrentacar/en/okinawa/)
 - [沖繩氣象台：颱風資訊與防災提醒](https://www.data.jma.go.jp/okinawa/typhoon/information/index.html)
 - [那霸機場：航班資訊](https://www.naha-airport.co.jp/flight/)
 
-資料查核日期：2026 年 10 月 1 日。颱風警報、航班、道路、營業所服務與訂單處理都可能即時變動；出發或還車當天，請以 OTS、航空公司、機場與住宿方的最新通知為準。
+資料查核日期：2026 年 10 月 1 日；OTS 預約方式與已訂客戶窗口於 2026 年 12 月 4 日依官網公告更新。颱風警報、航班、道路、營業所服務與訂單處理都可能即時變動；出發或還車當天，請以 OTS、航空公司、機場與住宿方的最新通知為準。

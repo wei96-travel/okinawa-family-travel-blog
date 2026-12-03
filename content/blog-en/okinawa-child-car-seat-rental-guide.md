@@ -2,7 +2,7 @@
 title: "Do You Need a Car Seat in Japan? Under 6 Is the Law — Okinawa Rentals"
 description: "Japanese law requires a child seat for every child under six, rental cars included. The three seat types, what four Okinawa companies actually stock, and six checks before you drive off the lot."
 date: "2026-08-01"
-updated: "2026-09-09"
+updated: "2026-12-04"
 category: "Rental car planning"
 tags: ["Okinawa car seat rental", "Japan child seat law", "Okinawa rental car with kids"]
 coverImage: "/images/articles/okinawa-car-seat-rental-guide/child-seat-safety-cover.webp"
@@ -69,6 +69,8 @@ If your child is anywhere near 100 cm, the section after next matters more than 
 These four are among the companies most often used by visiting families. OTS, Nippon and Toyota are large national chains with counters serving Naha Airport; Okinawa Rent-a-Car is a local Okinawan operator. Booking sites and comparison platforms usually resell one of these.
 
 These are the published figures as of August 8, 2026. They change, so confirm for your own dates. Fees are per rental, not per day, and ¥1,100 is roughly the price of a casual lunch in Japan — small enough that it should not decide which company you choose.
+
+> **Update, December 2026:** OTS's operator reported a leak of customer data from its booking site in October 2026. New OTS bookings now go through a dedicated request form, and the rest of the OTS website currently redirects to that notice. The OTS figures here were checked before the incident; confirm them in your booking request.
 
 | | OTS | Nippon | Toyota | Okinawa Rent-a-Car |
 | --- | --- | --- | --- | --- |
@@ -303,6 +305,7 @@ A correctly fitted seat is one part of a workable self-drive trip. Long drives s
 
 Rental figures in this guide were checked on August 8, 2026 against each company's own published pages. Prices, seat models and policies change, so confirm with your rental company before travel. The Japanese message templates are compiled from those published sources; they are a starting point for your enquiry, not a guarantee of what any company will supply.
 
+- [OTS Rent-a-Car: notice on resuming new reservations](https://www.otsinternational.jp/otsrentacar/cn/notes/notice/)
 - [Japan National Police Agency: Child seats](https://www.npa.go.jp/bureau/traffic/anzen/childseat.html)
 - [JAF: Choosing a child seat that fits](https://jaf.or.jp/common/safety-drive/protect-life/child-seat/search)
 - [Japan Ministry of Land, Infrastructure, Transport and Tourism: Child seats](https://www.mlit.go.jp/jidosha/anzen/02assessment/car_h25/safetydevice/childseat.html)

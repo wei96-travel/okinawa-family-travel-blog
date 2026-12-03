@@ -2,6 +2,7 @@
 title: "沖繩租車保險怎麼選？免責補償、NOC 與事故處理"
 description: "沖繩租車費用裡常含基本保障，但免責額、CDW、NOC 與道路救援不是同一件事。整理訂車頁怎麼看、親子家庭怎麼選，以及小擦撞後為什麼也要報警。"
 date: "2026-07-24"
+updated: "2026-12-04"
 category: "租車交通"
 tags: ["沖繩租車", "租車保險", "CDW", "NOC", "沖繩親子自駕"]
 coverImage: "/images/articles/okinawa-rental-car-insurance-noc-guide/insurance-counter-cover.webp"
@@ -96,6 +97,8 @@ Toyota Rent a Car、Times CAR RENTAL、Nippon Rent-A-Car 與 OTS 公開的常見
 
 部分租車公司把需要專業清潔的髒污與異味列入 NOC 或另外收清潔費。OTS 的方案頁面就明列，嘔吐物、菸味等造成車內髒污或異味時，可能收取 2 萬日圓清潔費。
 
+> **2026 年 12 月補充：** OTS 的經營公司在 2026 年 10 月公布預約網站顧客個資外洩，目前改用專用表單受理新預約，官網其他頁面都導向這則公告。本文的 OTS 資料是事件前查到的，申請時請在表單或確認信裡再確認。
+
 如果真的發生，先拍下現況並聯絡租車公司，問清楚可以怎麼處理。不要為了怕收費而隱瞞，也不要使用不確定的清潔劑刷座椅，弄成更難處理的痕跡。
 
 車上可以準備小毛巾、替換衣物和空袋，但這篇不硬放商品。這類用品在[沖繩夏季親子旅行行李清單](/blog/okinawa-summer-family-packing-list)已經有完整整理。
@@ -179,6 +182,7 @@ Toyota Rent a Car、Times CAR RENTAL、Nippon Rent-A-Car 與 OTS 公開的常見
 
 本文依 2026 年 7 月 24 日可查到的租車公司官方資料整理。方案名稱、價格、補償範圍與排除條款都可能調整，預約與取車時請以租車公司最新頁面和你的訂單為準。
 
+- [OTS 租車：恢復受理新預約的公告](https://www.otsinternational.jp/otsrentacar/cn/notes/notice/)
 - [Times CAR RENTAL：Insurance & Compensation](https://www.timescar-rental.com/en/support/)
 - [Nippon Rent-A-Car：Insurance & Accident](https://www.nipponrentacar.co.jp/en/nrglobal/guide/insurance.html)
 - [Nippon Rent-A-Car：事故發生時的處理](https://www.nipponrentacar.co.jp/contact/accident.html)

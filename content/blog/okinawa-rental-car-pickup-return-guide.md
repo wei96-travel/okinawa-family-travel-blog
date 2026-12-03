@@ -2,6 +2,7 @@
 title: "沖繩租車還車要抓多久？那霸機場取車、接駁與回程時間"
 description: "沖繩還車時間怎麼抓？帶小孩自駕要把加油、驗車、接駁回那霸機場都算進去，取車與還車流程一次整理。"
 date: "2026-07-24"
+updated: "2026-12-04"
 category: "租車交通"
 tags: ["沖繩租車", "那霸機場租車", "沖繩自駕", "沖繩親子自駕", "沖繩還車"]
 coverImage: "/images/articles/okinawa-rental-car-pickup-return-guide/airport-shuttle-family.webp"
@@ -31,7 +32,9 @@ coverCaption: "抵達那霸機場後，多數機場周邊租車公司還要搭�
 
 ## 抵達機場後，不一定是在航廈直接拿車
 
-以 OTS、Nippon Rent-A-Car 等機場周邊據點為例，旅客抵達那霸機場後，要先到指定站牌搭免費接駁車，再到營業所辦手續。OTS 官方寫的機場到豐崎營業所車程約 15～20 分鐘；Nippon 也提醒，塞車或施工時，機場與營業所之間可能花到約一小時。
+以 OTS、Nippon Rent-A-Car 等機場周邊據點為例，旅客抵達那霸機場後，要先到指定站牌搭免費接駁車，再到營業所辦手續。OTS 官網 2026 年 7 月查核時寫機場到豐崎營業所車程約 15～20 分鐘；Nippon 也提醒，塞車或施工時，機場與營業所之間可能花到約一小時。
+
+> **2026 年 12 月補充：** OTS 的經營公司在 2026 年 10 月公布預約網站顧客個資外洩，目前改用專用表單受理新預約，官網其他頁面都導向這則公告。本文的 OTS 資料是事件前查到的，申請時請在表單或確認信裡再確認。
 
 不代表每次都會等一小時，但**接駁時間會浮動，也不能從行程裡省略**。
 
@@ -130,6 +133,7 @@ Nippon 豐崎據點目前明確提醒，還車應安排在班機起飛至少兩�
 
 ## 資料來源
 
+- [OTS 租車：恢復受理新預約的公告](https://www.otsinternational.jp/otsrentacar/cn/notes/notice/)
 - [OTS Rent-a-car：那霸機場國內線接駁說明](https://www.otsinternational.jp/otsrentacar/en/okinawa/pickup/naha-airport-domestic/)
 - [OTS Rent-a-car：租車取還車流程](https://www.otsinternational.jp/otsrentacar/en/guide/info/)
 - [Nippon Rent-A-Car：那霸機場豐崎營業所](https://www.nipponrentacar.co.jp/shop/area/okinawa/nahaair.html)

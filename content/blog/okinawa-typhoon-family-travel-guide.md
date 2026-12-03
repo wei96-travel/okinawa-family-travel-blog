@@ -2,6 +2,7 @@
 title: "沖繩遇到颱風怎麼辦？親子旅遊先做航班、租車、飯店三件事"
 description: "沖繩親子旅遊碰上颱風，不要急著改行程。依官方警報、航空公司與租車訂單資訊，先處理安全、住宿、交通與孩子的備用品。"
 date: "2026-07-25"
+updated: "2026-12-04"
 category: "沖繩行程"
 tags: ["沖繩颱風", "沖繩親子旅遊", "沖繩天氣", "沖繩租車", "沖繩雨天備案"]
 coverImage: "/images/articles/okinawa-typhoon-family-travel-guide/typhoon-family-scene-v2.webp"
@@ -73,6 +74,8 @@ coverCaption: "本站 AI 自製情境圖：天候有變時，先把家人的休�
 
 以 OTS 的安心方案說明為例，部分方案載明因颱風造成交通取消時可提供有限度的免費延長；但適用條件、最長時間與未投保方案都不同，不能把它當成所有租車公司的標準。OTS 的一般條款也要求若無法在約定時間還車，需聯絡營業所取得同意。
 
+> **2026 年 12 月補充：** OTS 的經營公司在 2026 年 10 月公布預約網站顧客個資外洩，目前改用專用表單受理新預約，官網其他頁面都導向這則公告。本文的 OTS 資料是事件前查到的，申請時請在表單或確認信裡再確認。
+
 這時候別做兩件事：
 
 - 不要為了怕錯過還車時間，在強風或警報下硬開車。
@@ -129,6 +132,7 @@ coverCaption: "本站 AI 自製情境圖：天候有變時，先把家人的休�
 
 ## 資料來源
 
+- [OTS 租車：恢復受理新預約的公告](https://www.otsinternational.jp/otsrentacar/cn/notes/notice/)
 - [沖繩氣象台：沖繩本島地方台風資訊與防災提醒](https://www.data.jma.go.jp/okinawa/typhoon/information/index.html)
 - [VISIT OKINAWA JAPAN：沖繩颱風注意事項](https://visitokinawajapan.com/plan-your-trip/useful-information/typhoon-precautions-okinawa/)
 - [氣象廳：台風相關氣象資訊](https://www.jma.go.jp/bosai/information/typhoon.html)

@@ -2,7 +2,7 @@
 title: "日本幾歲不用安全座椅？沖繩租車 6 歲規定、三種座椅與取車檢查"
 description: "日本法規未滿 6 歲一定要用安全座椅，但滿 6 歲不代表就能改繫成人安全帶，JAF 以身高約 150 公分為參考。整理三種座椅的身高範圍、租車公司規格可能更窄、預約要提供什麼，以及取車現場的 6 個檢查步驟。"
 date: "2026-07-14"
-updated: "2026-10-17"
+updated: "2026-12-04"
 category: "租車交通"
 tags: ["沖繩租車", "安全座椅", "親子自駕", "沖繩親子自駕"]
 coverImage: "/images/articles/okinawa-car-seat-rental-guide/child-seat-safety-cover.webp"
@@ -61,6 +61,8 @@ JAF 的分類中，嬰兒座椅約使用到身高 83 公分；幼兒座椅大約
 以 OTS 官網 2026 年 7 月可查到的資料為例，安全座椅租金是一台 1,100 日圓。未滿 6 歲的孩子如果沒有預約，也沒有自備座椅，OTS 寫明可能拒絕提供租車服務。
 
 OTS 也寫明，安全座椅由客人安裝；即使現場人員協助，最後的安全確認仍由客人負責。這不代表工作人員完全不管，而是家長不能省略最後一次檢查。
+
+> **2026 年 12 月補充：** OTS 的經營公司在 2026 年 10 月公布預約網站顧客個資外洩，目前改用專用表單受理新預約，官網其他頁面都導向這則公告。本文的 OTS 資料是事件前查到的，申請時請在表單或確認信裡再確認。
 
 ### 四家租車公司的座椅租金比較
 
@@ -158,6 +160,7 @@ OTS 也寫明，安全座椅由客人安裝；即使現場人員協助，最後�
 
 本文依照 2026 年 10 月 17 日可查到的公開資訊整理，沒有取代安全座椅說明書或門市現場指示。法規與租車公司政策可能調整，出發前仍要以官方公告為準。
 
+- [OTS 租車：恢復受理新預約的公告](https://www.otsinternational.jp/otsrentacar/cn/notes/notice/)
 - [警察庁：子供を守るチャイルドシート](https://www.npa.go.jp/bureau/traffic/anzen/childseat.html)
 - [国土交通省：チャイルドシート](https://www.mlit.go.jp/jidosha/anzen/02assessment/car_h25/safetydevice/childseat.html)
 - [JAF：子どもに合ったチャイルドシートを知ろう](https://jaf.or.jp/common/safety-drive/protect-life/child-seat/search)
