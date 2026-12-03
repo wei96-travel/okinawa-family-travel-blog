@@ -2,7 +2,7 @@
 // 用法：
 //   node scripts/indexnow.mjs                       送出上一個 commit 改到的文章
 //   node scripts/indexnow.mjs --since <commit>      送出 <commit> 之後改到的文章
-//   node scripts/indexnow.mjs /blog/slug /en/blog/slug ...   指定路徑或完整網址
+//   node scripts/indexnow.mjs blog/slug en/blog/slug ...     指定路徑或完整網址
 import { execSync } from "node:child_process";
 
 const HOST = "okinawafamilynotes.com";
@@ -34,6 +34,13 @@ if (args[0] === "--since") {
 }
 
 urls = [...new Set(urls)];
+// Git Bash 會把 "/blog/..." 改寫成 Windows 路徑，送出前先擋下格式不對的網址。
+const bad = urls.filter((url) => !/^https:\/\/okinawafamilynotes\.com\/[a-z0-9\/-]*$/.test(url));
+if (bad.length > 0) {
+  console.error("網址格式不對，沒有送出（在 Git Bash 請改用 blog/slug，不要加開頭斜線）：");
+  bad.forEach((url) => console.error("  " + url));
+  process.exit(1);
+}
 if (urls.length === 0) {
   console.log("沒有要送出的文章網址。");
   process.exit(0);
