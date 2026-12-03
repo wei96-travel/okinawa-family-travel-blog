@@ -1,5 +1,15 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-04 GEO：三篇舊文改成「先給答案」開頭（Claude Code；已發布，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。認領 `content/blog/okinawa-whale-watching-family-guide.md`、`content/blog/okinawa-last-day-family-plan.md`、`content/blog/okinawa-naha-rainy-indoor-decision-guide.md` 與本段交接；不動 Codex 的賞鯨草稿、聯盟連結、共用元件或工作區其他未提交改動。
+- 依據：Bing 網站管理員工具「AI Performance」（12/3 讀取）顯示 Copilot 引用本站 153 次，玉泉洞 41、12 月 33 最多；這三篇在 Bing 有搜尋曝光（賞鯨 25、最後一天與那霸雨天相關查詢各數次）但 AI 引用 0。共同差異：被引用的文章標題帶答案、第一段先給數字；這三篇開頭是情境鋪陳。完整數據見 `research/geo-baseline-2026-12-03.md`。
+- 改法：標題與 description 放入答案；開頭改成「先給答案」粗體段＋速查表或條列；內文事實不改，只重排。三篇加 `updated: "2026-12-04"`。
+- 12/4 重新查證：BERRY 那霸店 2026/12/19～2027/3/31、未見鯨魚保障 2027/2/1 起（官網）；Nippon 那霸機場營業所「接駁視狀況約 1 小時」（官網）；DMM 水族館通常 09:00～19:00、部分日期到 18:00；縣立博物館週五六到 20:00。
+- 發現但未處理：OTS 官網的那霸機場接駁說明頁已被換成「新預約受理恢復」公告（10/20 起暫停部分服務、11/13 起改用表單受理）。站內引用 OTS 的租車相關文章（`okinawa-rental-car-pickup-return-guide`、`okinawa-rental-car-family-guide`、`ots-rental-car-typhoon-guide` 等）資訊可能過時，需要另外複核；Nippon「起飛前至少兩小時還車」在目前官網頁面找不到。
+- 順手修掉三篇原有的「不是 A，而是 B」句型提醒。那霸雨天比較表原本是「欄＝地點」，手機卡片會出現沒有標題的列名，已改成「列＝地點」。
+- 建置：`.next/cache` 損壞導致 webpack WasmHash 錯誤，已改名為 `.next/cache-broken-20261204`（未刪除，可手動清掉）後建置通過；稽核 0 個重大問題。390px 三篇 scrollWidth=390、表格不左右滑。
+
 ## 2026-12-02 福岡實拍照片補進既有文章（Claude Code；已發布，認領已釋出）
 
 - **已發布**：commit `3b12e91` 推送 `origin/main`。正式站驗證 13 頁（新美食文、福岡 6 篇、沖繩 4 篇、OTS、英文兒童座椅）：HTTP 200、canonical 正確、390px scrollWidth 390、圖片 0 失效、文內連結全開新分頁、無星號／內部備註／重複標題；`/blog/fukuoka-family-food-guide` 已在 sitemap（lastmod 2026-12-02）。Search Console：2026-12-02 已由 Claude Code 用 Claude in Chrome 對 `/blog/fukuoka-family-food-guide` 送出一次「要求建立索引」，畫面顯示「已要求建立索引」（送出前狀態：網址不在 Google 服務中）。**可行做法**：開 `https://search.google.com/search-console?resource_id=sc-domain%3Aokinawafamilynotes.com` → 點右上放大鏡 → 用 computer `type` 輸入完整網址 → Enter → 等結果出現後點「要求建立索引」→ 等約 30 秒。直接開 `/search-console/inspect?...` 深層連結會 404，不要用。舊紀錄的「Claude 無法送出」已不適用此做法。
