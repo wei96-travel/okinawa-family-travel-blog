@@ -38,3 +38,30 @@
 - 時間：2027-01 上旬，或 FAQPage 結構化資料上線後 2～4 週。
 - Perplexity 先登入，10 題都測；第 8 題補測。
 - 指標：被引用次數 / 測試次數（這次是 1/11）。
+
+## 補充：Bing 網站管理員工具的 AI 引用數據（比手動測更準）
+
+網站早已加入 Bing 網站管理員工具（帳號是管理 Search Console 的同一個 Google 帳號），sitemap 正常（102 個網址、無錯誤）。左側「AI Performance」會列出 Microsoft Copilot 與合作夥伴 AI 回答引用本站的次數，這比上面的手動抽測可靠，之後以這裡為主要指標。
+
+截至 2026-12-03（資料到 11/30）：
+
+- 總引用 **153 次**，平均每天被引用的頁面 3 頁。單日最高 29 次（11/22）。
+- 被引用最多的頁面：
+
+| 頁面 | 引用次數 |
+|---|---|
+| okinawa-world-gyokusendo-family-guide（玉泉洞） | 41 |
+| okinawa-december-family-guide（12 月沖繩） | 33 |
+| okinawa-zoo-museum-family-guide（兒童王國） | 13 |
+| okinawa-american-village-family-guide（美國村） | 13 |
+| okinawa-family-stroller-guide（推車） | 12 |
+| senaga-island-family-guide（瀨長島） | 10 |
+| churaumi-aquarium-family-time（美麗海停留時間） | 10 |
+| 其他 8 頁 | 1～4 |
+
+- 有列出的查詢：「玉泉洞停留時間」被引用 32 次，佔該查詢 26.67% 的引用份額。
+- 同期 Bing 一般搜尋：689 次曝光、49 次點擊。
+
+**共同點**：被大量引用的頁面，標題都是「停留時間抓多久」「幾月怎麼玩」這類具體問題，開頭第一段就直接給數字。
+
+**IndexNow**：2026-12-03 已設定（`public/629bcbeeb95aae6b5b8890c59ca3ab79.txt`、`npm run indexnow`），並送出 6 篇福岡文章。
