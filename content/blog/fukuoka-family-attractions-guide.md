@@ -2,7 +2,7 @@
 title: "福岡親子景點怎麼選？第一次自由行先用這 4 個方向排，不必一天跑很多地方"
 description: "第一次帶孩子去福岡，親子景點怎麼挑才不會太趕？從室內放電、動植物園、百道到水族館，先依孩子狀態與天氣選一個方向安排。"
 date: "2026-10-29"
-updated: "2026-12-02"
+updated: "2026-12-06"
 category: "日本親子旅行"
 tags: ["福岡親子", "福岡親子景點", "福岡自由行", "福岡室內景點", "福岡水族館"]
 coverImage: "/images/articles/fukuoka-first-time-family-stay-guide/fukuoka-tower-2025.jpg"
@@ -44,6 +44,10 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 ### 看完還有體力：順路去櫛田神社看裝飾山笠
 
 博多 Riverain 和櫛田神社同在博多川端一帶，中間有川端商店街相連。孩子看完麵包超人還有精神，可以順路走過去看看。
+
+走在川端商店街時，可以讓孩子看看腳下：路面嵌著麵包超人角色的地磚，本站就在這裡拍到紅精靈，可以邊走邊找。
+
+![川端商店街路面上嵌著的紅精靈角色地磚，四周是灰色石材地面](/images/articles/fukuoka-real-photos/kawabata-dokinchan-tile.jpg "川端商店街路面上的紅精靈地磚。本站實拍。")
 
 櫛田神社除了 6 月以外，全年都能看到高大的裝飾山笠，每年 7 月 1 日換成新主題。搭地鐵七隈線到櫛田神社前站，步行約 2 分鐘。
 
