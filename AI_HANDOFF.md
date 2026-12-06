@@ -1,5 +1,14 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-06 Codex 未提交沖繩工作整理（Claude Code；已完成，認領已釋出）
+
+- wei96 指示：「之前 codex 的沖繩看看有哪些需要整理 或是問一下codex 沒問題就把該要處理的都處理」。Claude Code 先以 `codex exec --sandbox read-only` 請 Codex 對照自己的對話紀錄逐項回答來源、核可與建議；Codex 回覆目前沒有進行中、不能碰的工作。
+- 已提交：`AGENTS.md` 手機模式規則（wei96 9/27 要求記錄）、`AI_COLLABORATION.md` Evidence tool priority（wei96 9/26 要求）、本交接檔先前未提交的各段、Neo Park 研究補充與 5 份已發布文章的研究筆記（沖繩 12 月、賞鯨兩份、預算、福岡機場；狀態行改成已發布並附 commit），以及福岡 12 月研究筆記。Trip.com、沖繩 12 月、賞鯨、Neo Park、公園比較文 5 段標題改成已發布。
+- 移出 public：沖繩 12 月封面原始 PNG（2.6 MB，正式文用 JPG）移到 `100_Todo/projects/2026-11-14_沖繩12月封面原圖/`（不提交），`image-sizes.json` 重產後已無該筆。
+- 移到 Windows 資源回收筒（可救回）：已發布文章的 7 份舊草稿副本、3 份未發布草稿（美麗海更新、兒童王國 10 月更新已由 `0369b41`、`8c5e531` 併入正式文；三景點購票決策稿未核可且票價已過期）、未採用的 `app/previews/onna-hotel-cards/` 預覽路由。
+- **刻意未動，等 wei96 決定**：eSIM 檢查表改成公開閱讀（`app/blog/[slug]/page.tsx`、`app/checklist/okinawa-esim-setup-card/page.tsx`、兩篇 eSIM 文各加一段）。Codex 10/21 做完後請 wei96 回「推」才上線，紀錄裡沒有這個「推」。
+- 保留不動：`research/2026-10-17-onna-stay-conversion-brief.md`（恩納轉換構想未核可）、根目錄 `.weini-site-*`、`.weini-steamer-publish/`、`.tools/`、`000_Agent/`、`work/`、`100_Todo/previews/`、`100_Todo/drafts/social/`、`100_Todo/plans/2026-09-2*`。這些都不該進 Git，也沒有被 `.gitignore` 排除，提交時只 stage 明確路徑。
+
 ## 2026-12-05 福岡景點文補紅精靈地磚照（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。認領 `content/blog/fukuoka-family-attractions-guide.md` 與新增 `public/images/articles/fukuoka-real-photos/kawabata-dokinchan-tile.jpg`。
@@ -57,16 +66,116 @@
 - 全站順手修正（線上會露出符號）：7 篇的 `*星號圖說*` 移進圖片 title 後刪掉（美麗海、古宇利、美國村、北部一日遊、福岡行程、福岡住宿區域、福岡飯店比較；飯店比較的「不是飯店實景」一併保留）；`ots-rental-car-typhoon-guide.md` 刪內文重複的 `# 標題`；景點文 5 條 `<https://…>` 改成文字連結；`okinawa-child-sick-injured-guide.md` 4 處粗體內含程式碼格式（線上顯示 `**…#7119**`）改成純文字；英文兒童座椅文 2 處 `*yōji…*` 斜體星號移除。建置後掃描全站 81 個文章頁，已無未轉換的 `*`、`**`、`#`、`<https`、`](`。
 - 檢查：`npm run build` 通過（120 頁、0 個重大問題，35 個口吻提醒皆為既有）；390px 實測 13 頁 scrollWidth 390、圖片無失效、文內連結全開新分頁、每頁一個 h1。`content/image-sizes.json` 提交時排除他人未提交的 `okinawa-december-family-cover.png` 一筆。
 
-## 2026-09-27 瀨長島親子攻略草稿中（Codex）
+## 2026-11-22 高流量文章合作入口第二批（Claude Code；已發布，認領已釋出）
+
+- 已釋出，無 Active owner（原認領 `content/blog/okinawa-american-village-family-guide.md`、`content/blog/okinawa-baby-supplies-shopping-guide.md`、`content/blog/okinawa-yui-rail-family-guide.md`、`content/blog/okinawa-world-gyokusendo-family-guide.md` 與本段交接。不修改恩納住宿、租車樞紐、公寓式飯店、共用元件或工作區其他未提交變更。
+- 依據同第一批（`100_Todo/projects/2026-11-18_沖繩流量文章合作連結建議.md`）：這 4 篇近 3 個月合計約 711 次點擊，合作入口在中後段或沒有。wei96 於 2026-11-22 同意先做部落格第二批。完成後先給手機畫面，取得明確發布確認前不提交、不推送。
+- 2026-11-22 已改完、待 wei96 審閱：美國村把 `{{trip_dynamic_hotel_banner:chatan}}` 從住宿段（約 67%）移到「停留時間怎麼抓」後（31%），3 間飯店說明與連結原位保留；停車段不加租車入口（讀者已有車，不合情境）。玉泉洞「票價與營業時間」整段移到「先判斷」後（53%→28%），票價與營業時間 11/22 回官網核對未變，Klook 文字連結改按鈕並新增 KKday `178749?cid=27107`（11/22：Klook NT$388、90 天、有條件取消；KKday NT$395、免兌換方案 3 個月、不可取消）；`updated` 未改。單軌「先決定」後加 KKday 巴士一日遊 `35809?cid=27107`（33%）。尿布奶粉「嬰兒床」段加站內連結到公寓式飯店文。`content:audit:strict` 0 個重大問題、這 4 篇無提醒；390px 4 頁無橫向溢位。
+- wei96 於 2026-11-23 回覆「推」。`npm run build` 通過；commit `04843e7` 只含 4 篇文章，已推送 `origin/main`。正式 HTTPS 已驗證：4 頁 200；玉泉洞有 KKday 178749 與 Klook 兩個 sponsored 按鈕；單軌有 KKday 35809；尿布奶粉有公寓式飯店站內連結；美國村 390px 實測北谷動態卡片在 31%、iframe 載入、3 間飯店連結仍在 69%～74%，無橫向溢位。未改 `updated`，未送索引要求。
+- 留給下次：美國村「11 月不要把美國村排成固定有煙火」小標，12 月後需依北谷町觀光協會公告更新；北谷動態卡片內 Trip.com 小工具顯示「undefined」為第三方資料缺漏。成效判讀與第一批同在 2026-12-09 前後看 GA4 `affiliate_click`。
+
+## 2026-11-18 高流量文章合作入口提前（Claude Code；已發布，認領已釋出）
+
+- 已釋出，無 Active owner（原認領 `content/blog/okinawa-car-seat-rental-guide.md`、`content/blog/okinawa-family-stroller-guide.md`、`content/blog/okinawa-zoo-museum-family-guide.md`、`content/blog/churaumi-aquarium-family-time.md` 與本段交接。不修改恩納住宿、租車樞紐（Codex 11/15 已整理）、共用元件或工作區其他未提交變更。
+- 依據：Search Console 近 3 個月這 4 篇合計約 813 次點擊，但合作入口在文章約 50%～56% 處或完全沒有。這輪只把入口移到讀者做決定的段落、補一個不自駕選項，不改其他事實內容。建議清單在 `100_Todo/projects/2026-11-18_沖繩流量文章合作連結建議.md`（不提交）。
+- wei96 於 2026-11-18 回覆「你先做」。完成後先給手機畫面審閱，取得明確發布確認前不提交、不推送。
+- 2026-11-18 已改完、待 wei96 審閱：汽座文「先看結論」後加租車比價按鈕（沿用 `trip_sub1=article_car_seat`，按鈕位置 47%→16%，中段原按鈕保留）；推車文自駕段加租車按鈕（同一後台紀錄 `D19684464`，新標籤 `trip_sub1=article_stroller`）與汽座文站內連結；兒童王國「先在線上買票划算嗎？」整段移到票價表後（56%→40%），價格更新為 11/18 查看值（Klook NT$168 起／零售 NT$207；KKday NT$183／原價 NT$207，1 天前免費取消），新增 KKday 商品 `573966?cid=27107`；美麗海「從那霸出發」段加 KKday 巴士一日遊 `35809?cid=27107`（11/18 核對：中文導遊、1 人成團、水族館約 4 小時、全程約 11 小時、0～3 歲免費無座位）。美麗海文原本已連到恩納住宿文，不重複加。
+- 檢查：`content:audit:strict` 0 個重大問題、這 4 篇無提醒；`git diff --check` 通過；390px 本機預覽 4 頁 `clientWidth=scrollWidth`，新按鈕皆為 `rel="sponsored noreferrer noopener"`。未自行點擊任何追蹤連結；`updated` 日期未改（沒有重新核對全文事實）。
+- 審閱時發現兒童王國文仍有「2026 年 10 月出發前」小節。wei96 回覆「先改兒童王國再推」：該節改為「11 月到明年 1 月出發，先確認這幾件事」，內容依 11/18 園方官網重核（12/30～1/1 不營業、正門旁電扶梯 2026-09-15 起停用至 2027 年度內、戲水區 11/5 起改冬季鞦韆區、屋久島猿週一三暫停至 2027 年 1 月底、11/23 沖繩市民免費日擁擠）；推車段與常見問答補電扶梯改道；資料來源加三則公告；`updated` 改為 2026-11-18（只有這篇，其他三篇未改日期）。12 月活動園方 11/18 尚未公告。
+- `npm run build` 通過（77 篇、0 個重大問題）。commit `0187d51` 只含 4 篇文章，已推送 `origin/main`；交接檔、建議清單與共享工作樹其他變更未納入。正式 HTTPS 已驗證：4 頁新按鈕皆在且帶 sponsored 標記；兒童王國頁顯示更新 2026-11-18、新段落正常、390px 無橫向溢位；sitemap `lastmod=2026-11-18`。未送索引要求（sitemap 已更新）。
+- 下次檢查：2026-12-09 前後看 GA4 `affiliate_click` 依頁面與按鈕文字分開判讀（汽座「先比較…」對「查看…」、兒童王國 Klook 對 KKday、美麗海「不自駕」），以及 Trip.com `article_stroller` 與 KKday 後台。第二批候選：美國村、單軌、玉泉洞、尿布奶粉（見建議清單）。
+
+## 2026-11-15 Trip.com 點擊頁轉換整理（Codex；已發布，認領已釋出）
+
+- Active owner：Codex。認領 `content/blog/onna-family-stay-guide.md`、`content/blog/okinawa-rental-car-family-guide.md` 與本段交接；只整理既有 Trip.com 預訂入口的決策文案與位置，不新增平台、不生成新追蹤連結、不修改共用元件或其他工作區變更。
+- 依 Trip.com 後台 2026-11-07 至 11-14 的可驗證資料：4 次點擊、0 訂單；既有點擊集中於恩納住宿與租車頁。此輪目標是讓讀者在保留原本完整攻略的前提下，更快到達對應的比較入口；完成後需建置與手機檢查，並先供 wei96 審閱，未取得發布確認不提交或推送。
+- 已完成去識別文字第二審：租車 CTA 的移動與明確文案無阻擋；恩納標題避免替讀者下決定，已由「已確定」改為條件式「若已確定」。保留所有原有追蹤網址、OTS 不上比價平台提醒與各飯店限制。
+- `npm run build` 已通過：77 篇文章、0 個重大問題、119 個靜態頁；`git diff --check` 通過。第一次建置與另一工作階段同時建立 `.next` 失敗，未刪除任何共享產物，重跑後成功。
+- wei96 於 2026-11-15 明確回覆「推」後，`content/blog/onna-family-stay-guide.md` 與 `content/blog/okinawa-rental-car-family-guide.md` 已以 commit `0b3588a`（`Clarify-Trip-booking-choices`）推送 `origin/main`。正式 HTTPS 已驗證：兩頁均顯示更新日 2026-11-15；恩納頁顯示條件式比房段和四個既有 Trip.com 入口，租車頁在選好供應商後顯示日期比價入口。共享工作樹其他變更未納入提交。
+
+## 2026-11-14 福岡機場國際線親子進市區（Codex；已發布）
+
+- 2026-12-02 wei96 指示移交：`content/blog/fukuoka-airport-international-family-transfer.md` 改由 Claude Code 認領（見最上方福岡實拍段）。
+- 原 Active owner：Codex。認領 `research/fukuoka-airport-international-family-transfer-2026-11-14.md`、`content/blog/fukuoka-airport-international-family-transfer.md` 與本段交接；不修改既有福岡正式文章、飯店連結、eSIM、元件或其他工作區變更。
+- 站內盤點後確認：`fukuoka-first-time-family-stay-guide` 已處理博多／天神／百道住宿區，`fukuoka-family-hotel-candidates` 已處理三間候選飯店，`fukuoka-family-attractions-guide` 與 `fukuoka-family-4-days-itinerary` 已處理景點和四天行程。因此不再重寫住宿區域，改做台灣旅客抵達福岡國際線後，帶孩子與行李去博多／天神的獨立決策文。
+- 已用福岡機場、福岡市地下鐵與西鐵官方資料複核國際線／國內線接駁、地鐵與直達巴士的實際邊界。文章、本站 AI 情境封面與單一尺寸索引已於 commit `77cfed0` 推送至 `origin/main`；公開頁、canonical、封面與 sitemap 均已驗證。三條站內連結均存在，封面為 1600×900 JPG（約 240 KB）。
+
+## 2026-11-14 沖繩 12 月親子攻略（Codex；已發布，認領已釋出）
+
+- Active owner：Codex。認領 `100_Todo/drafts/articles/2026-10-12_okinawa-december-family-guide.md`、`research/okinawa-december-family-2026-11-14.md`、`public/images/articles/okinawa-december-family-guide/okinawa-december-family-cover.webp` 與本段交接；不修改正式文章、eSIM、元件或其他工作區變更。
+- 選題理由：12 月出發期已近；站內已有 11 月文與剛複核的賞鯨文，但尚無可公開索引的 12 月親子總覽。本文將作為季節入口，導向賞鯨、雨天、住宿區與北部行程，不重複寫單一景點。
+- 2026-11-14 已先複核沖繩官方旅遊指南、沖繩觀光資訊網站、東南植物樂園與沖繩兒童王國的公開資料。草稿會明確區分「已公告活動」與「出發前仍須逐一確認」；東南植物樂園採園方官網的 2026/10/24–2027/5/23，不採觀光網站列表互相矛盾的 10/23 日期。
+- wei96 已於 2026-11-14 審閱摘要與封面後明確回覆「推」。稿件已移入 `content/blog/okinawa-december-family-guide.md`；未新增任何追蹤連結。`npm run build` 已通過（76 篇文章、0 個重大問題、118 個靜態頁）。正式提交為 `40175ca`（`Publish December Okinawa family guide`），只含文章、JPG 封面與該封面尺寸資料；共享工作樹的其他變更未納入。已推送 `origin/main`，公開 HTTPS 文章、canonical、封面與 sitemap 均回應 200；sitemap 已列出此網址，`lastmod=2026-11-14T00:00:00.000Z`。由於目前無可操作的 Search Console 工作階段，尚未檢視索引狀態或提交索引要求。
+
+## 2026-11-12 賞鯨親子文跨季複核（Codex；已發布，認領已釋出）
+
+- Active owner：Codex。只認領 `100_Todo/drafts/articles/2026-09-27_okinawa-whale-watching-family-guide.md`、新增的 2026-11-12 賞鯨複核筆記與本段交接；不修改正式文章、既有封面、聯盟連結、網站元件或其他工作區變更。
+- 11/12 重新核對官方旅遊指南、BERRY 那霸、ISLAND MESSAGE 北谷與 Klook 活動頁。文章仍維持待審，沒有移入 `content/blog/`、沒有發布、沒有建立或點擊任何新的追蹤連結。
+- wei96 已於 2026-11-12 看完完整更新稿後明確回覆「推」。本輪以保留原始發布日 `2026-09-29`、新增 `updated: 2026-11-12` 的方式更新既有同網址文章；不另開重複 URL。
+- 已完成事實複核、站內連結檢查與 `git diff --check`；`npm run content:audit:strict` 為 0 個重大問題，`npm run build` 通過。既有全站口吻提醒未作為本輪變更提交。
+- 已以 commit `bdd8c3f`（`Refresh whale watching family guide`）推送 `origin/main`；提交只包含 `content/blog/okinawa-whale-watching-family-guide.md`。
+- 正式 HTTPS 已複核為 200，含 `article:modified_time=2026-11-12`、更新後的提前返港提醒、Klook Ad ID `1459937`、KKday `cid=27107` 與正確 canonical。正式 sitemap 已列出同一 URL，`lastmod=2026-11-12T00:00:00.000Z`。
+- 此為既有、已索引網址的內容更新，sitemap 已通知更新；不重複送出索引要求。共享工作樹其他既有變更及本輪研究／待審草稿均未納入提交。
+
+## 2026-09-28 古宇利島分潤補強（Codex；使用者已確認推送）
+
+- wei96 明確決定不等 2026-10-05，現在發布古宇利島頁的分潤補強。原兒童王國測試不再以全站總 `affiliate_click` 當單一變因；10/05 仍以該頁 `source_page` 與 Klook Ad ID `1443707` 個別判讀。
+- `content/blog/kouri-island-family-guide.md` 新增「古宇利島要買票嗎」決策段：自駕家庭只在需要室內展望／海洋塔時看 KKday 電子票；不自駕家庭比較美麗海、古宇利島與萬座毛巴士一日遊。古宇利島、大橋與海灘本身免費，沒有把免費景點包裝成必買票。
+- 兩條合作網址都使用已核准 CID `27107`，共用渲染器已確認輸出 `decision_cta`、`rel="sponsored noreferrer noopener"`、新分頁與 GA4 `affiliate_click`；390px 實測 `clientWidth=scrollWidth=375`，按鈕文字完整換行。
+- 官方海洋塔資料於 2026-09-28 複核：10:00～18:00、最晚 17:30 入園；16 歲以上 1,000 日圓、6～15 歲 500 日圓、未滿 6 歲免費。KKday 海洋塔票明列不可取消／不可改期；巴士商品明列中文導遊、1 人成團、水族館約 4 小時及 0～3 歲免費但不提供座位。
+- `content:audit:strict` 通過（62 篇、0 重大問題、28 個既有提醒）；Next.js production build 通過（95 個靜態頁）。本次提交只可包含古宇利文章，不得帶入共享工作樹的 Neo Park、規則、研究、交接或第二品牌變更。
+- wei96 明確回覆「推吧」後，古宇利文章已以 commit `ab2194b` 提交；提交只含該文章一個檔案，交接本與其他共享變更均未暫存。
+- commit `ab2194b` 已推送 `origin/main`。正式頁已從 HTTPS 網址重開確認新增段落與兩個 CID `27107` 按鈕；375px 實測 `clientWidth=scrollWidth=375`，封面 naturalWidth 1600，canonical 正確。正式 sitemap 已包含該網址且 `lastmod=2026-09-28T00:00:00.000Z`。Search Console 確認該網址原本已在 Google 服務中；wei96 當次回覆「送吧」後，已於 2026-09-28 送出一次重新建立索引要求，畫面顯示「已要求建立索引」與「已將網址加入優先檢索佇列」。不要重複提交。
+
+## 2026-09-27 下一輪內容 Google 驗證完成（Codex；賞鯨已開稿）
+
+- Active owner：Codex。新增 `100_Todo/plans/2026-09-27-next-content-google-validation.md`、`research/okinawa-whale-watching-family-2026-09-27.md` 與 `100_Todo/drafts/articles/2026-09-27_okinawa-whale-watching-family-guide.md`；本輪不修改正式文章、Neo Park 草稿、第二品牌或電子報檔案。
+- 2026-09-28 手機預覽發現 KKday `cid` 連結尚未被共用渲染器辨識，會缺少 `rel="sponsored"` 與 GA4 `affiliate_click`。本輪追加認領 `lib/affiliate.ts`、`components/tracked-affiliate-link.tsx` 與臨時本機預覽路由；只補 KKday 辨識與驗收，不改其他平台規則。
+- Google Keyword Planner 以台灣／繁中／Google／過去 12 個月實測住宿與票券候選。下一篇票券文選 `沖繩賞鯨`：100～1,000／月、低廣告競爭、站內零專文，SERP 同時有內容站、官方指南與 Klook 商品。
+- 下一篇住宿文選「名護還是本部」區域決策：`名護住宿`、`沖繩北部住宿`、`沖繩名護住宿` 均為 100～1,000／月且高商業意圖；不能再寫泛用 Top 10，也不能重做已有的美麗海附近三間住宿文。
+- 賞鯨已讀沖繩官方指南與 BERRY、ISLAND MESSAGE、Cerulean Blue 的 2026–2027 業者頁。BERRY 明列 2026-12-19～2027-03-31、約 4 小時、推車不能上船與幼兒需背帶；頁面宣傳的「0～5 歲免費」和正式價表的 3～5 歲收費互相矛盾。北谷兩家雖接受 0 歲，仍有自行步行或依海況拒絕登船條件，不能把「無年齡限制」寫成適合所有幼兒。
+- Klook 公開活動 `132053` 已正常核對：那霸／北谷／本部三出發地、約 3～4 小時，目前所見套餐為 48 小時內確認、72 小時前免費取消、最低 10 人成團。商品概述仍有 2026 年保障日期，與那霸套餐現行 2027 年日期不一致；寫稿須依選定日期與套餐重新核對，不能把未選日期的顯示價格當成固定價格。
+- 賞鯨完整草稿已完成：正文約 5,300 字元、6 條站內連結均存在，frontmatter 可解析且 `git diff --check` 通過。文章明確區分「業者接受年齡」與「孩子是否適合 3～4 小時船程」，並比較那霸／北谷／本部、上午／下午、暈船及未見鯨魚保障；尚未移入正式內容或發布。
+- wei96 已確認自然感 AI 情境封面；定稿存於 `public/images/articles/okinawa-whale-watching-family-guide/okinawa-whale-watching-cover.webp`，1600×900、約 130 KB。畫面為一家三口穿救生衣在船內觀看遠方鯨尾，frontmatter 已清楚標註非沖繩實際行程照片。
+- Klook 聯盟後台已建立本文的 Klook 追蹤連結，Ad ID `1459937`，標籤為 `blog_whale_watch_guide`／`whale_watch_ticket`／`article_cta`，落地活動 `132053`。CTA 要求讀者先選日期，再核對那霸／北谷／本部、兒童年齡、語言、取消與保障；未自行點擊追蹤網址，避免污染成效。
+- KKday 帳號已核准，本文加入產品 `20223` 的合作連結 `https://www.kkday.com/zh-tw/product/20223?cid=27107`。後台確認此產品屬 5% 的一般體驗活動；正文只把它列為那霸／北谷方案的另一個比較入口，不宣稱一定較便宜，也未自行點擊連結。收款與身分資料可在領款前由 wei96 本人補齊，不影響目前建立與使用追蹤連結。
+- 2026-09-28 已修正共用聯盟辨識：`kkday.com` 且帶 `cid` 的網址現在會以 `KKday` 送出 GA4 `affiliate_click`，並產生 `rel="sponsored noreferrer noopener"`；不帶 `cid` 的普通 KKday 資料來源仍是一般外部連結。390px 正式內容預覽實測文件 `clientWidth=scrollWidth=375`、封面 1600×900 載入，Klook 與 KKday 各一個追蹤入口。
+- wei96 質疑內容吸引力後重新檢討：原稿前半段過早堆疊不能登船、暈船與退款風險，且兩個平台入口埋在全文約七成位置。已把開頭改為先說明冬季限定價值，再保留適合度邊界；Klook／KKday 比較與兩個 `decision_cta` 按鈕提前到出發港決策後。兩個按鈕均有 `rel="sponsored noreferrer noopener"`、新分頁與獨立 GA4 位置標記。新版手機畫面已交付，wei96 已於 2026-09-28 明確回覆「可以發布」。
+- 2026-09-28 正式 `npm run build` 已通過：strict content audit 62 篇、0 個重大問題、28 個口吻提醒，Next.js 編譯／型別／95 個靜態頁均成功；canonical 為正式 HTTPS 網址，手機版無橫向溢位。發布提交只包含正式文章、封面與兩個 KKday 追蹤修正檔，不納入共享工作樹的其他修改。
+- 2026-09-28 賞鯨文章已由 Codex 以 commit `1dd575f` 推送 `origin/main`。正式網址、1600×900 封面、合作聲明、Klook／KKday 各一個 `decision_cta`、canonical 與 sitemap 均已從公開站重開驗證；Search Console 已顯示「已要求建立索引」，本次只提交一次。
+- 順序不變：9/28 先完成 Neo Park 跨日查價，再完成四園比較；之後審閱賞鯨草稿的完整精確版本，北部住宿第二。北部住宿目前仍只是研究，不得宣稱已完成文章或發布。
+
+## 2026-09-27 瀨長島親子攻略已發布（Codex）
 
 - Active owner：Codex。只認領新增檔案 `research/senaga-island-family-2026-09-27.md`、`100_Todo/drafts/articles/2026-09-27_senaga-island-family-guide.md` 與本段交接；不修改其他工作階段的 Neo Park、第二品牌或電子報檔案。
 - 選題依據：既有 Keyword Planner 紀錄顯示 `瀨長島` 為 1 萬～10 萬／月；2026-09-27 實查搜尋結果後，首頁有個人旅遊文章與官方頁，不是只有 OTA。現有內容多處理美食、拍照與南部一日遊，本站改回答親子停留時間、推車／尿布、停車滿位與抵達／離境日取捨。
 - eSIM 候選同日撤回：雖有 1,000～1 萬／月與高商業意圖，但搜尋結果已由專門 eSIM 網站與平台以方案比較、收訊實測占據；本站沒有第一手收訊測試，現在寫沒有足夠差異。
-- 研究筆記與 186 行完整草稿已完成。事實輪核對官方營業、停車、公車、哺乳／尿布與行李資訊；讀者輪刪除模板式開頭並保留明確取捨；交付輪確認 6 條站內連結都存在、合作追蹤網址為 0、`git diff --check` 通過。
-- 已把完整稿交給 Claude Code 做只讀第二審；登入狀態正常，但程序連續 90 秒沒有任何輸出後中止。本輪不可記成 CC 通過，發布前仍需補第二審或如實記錄阻擋。
-- 本輪只保存研究與完整草稿，不移入 `content/blog/`、不做封面、不放分潤連結、不發布。下一步是把完整版本交 wei96 審稿；取得精確版本確認後才進入封面、正式文章、稽核與建置。
+- 研究筆記與完整草稿已完成。事實輪核對官方營業、停車、公車、哺乳／尿布、行李及龍神之湯資訊；讀者輪保留明確取捨；交付輪確認 6 條站內連結都存在、`git diff --check` 通過。
+- wei96 於 2026-09-27 回覆「可」後，草稿新增兩個由聯盟後台產生的獨立追蹤入口：DMM Klook `aff_adid=1457088`、琉球溫泉瀨長島飯店 Trip.com `trip_sub1=blog_senaga_ryukyu_onsen`／`trip_sub3=D19984960`。Trip.com 已切換成台灣繁中 `tw.trip.com` 版本；兩條均未自行點擊，避免污染成效數字。
+- 新增段落再次交給 Claude Code 做不含帳號或個資的唯讀第二審，程序連續 90 秒仍無輸出後中止。本輪不可記成 CC 通過；已如實保留第二審未完成紀錄。
+- wei96 於 2026-09-27 明確回覆「可以發布」。正式文章、AI 情境示意封面與內容規劃已提交為 `1f352ab`（`Publish Senaga Island family guide`）並推送至 `origin/main`。
+- 完整 `npm run build` 通過：strict content audit 61 篇、0 個重大問題、Next.js 編譯／型別／94 個靜態頁面均成功。390px 手機版確認無橫向溢位，封面 1600×900 正常載入；canonical、合作揭露、兩條 `rel="sponsored noreferrer noopener"` 連結均正確。
+- 正式網址：`https://okinawafamilynotes.com/blog/senaga-island-family-guide`。正式 sitemap 回應 200，已包含此網址與 `lastmod=2026-09-27T00:00:00.000Z`。wei96 當次確認後，Search Console 已於 2026-09-27 送出一次索引要求並顯示「已要求建立索引」；不要重複提交，等待 Google 檢索。
+- `AI_HANDOFF.md` 另有其他工作階段變更，本段只更新在工作樹，未把整份交接檔混入提交。
 
-## 2026-09-27 沖繩親子公園比較文研究中（Codex）
+## 2026-09-27 Neo Park 9/28 票價預查完成（Codex；已於 9/28 發布 `5e40db6`）
+
+- Active owner：Codex。延續既有認領，只修改 `100_Todo/drafts/articles/2026-09-25_neo-park-okinawa-family-guide.md`、`research/neo-park-okinawa-family-2026-09-25.md` 與本段交接；未碰 `AI_COLLABORATION.md`、第二品牌、GetResponse 或其他未追蹤檔案。
+- 2026-09-27 已重新讀 Neo Park 官網料金頁、設施頁與四個官方預約商品。料金頁仍顯示季節價到 9/27；官方預約商品已明列 `2026-09-28～2027-04-23` 的未來適用區間，因此新價格不是從舊價猜測。
+- 草稿已補官方線上預約價：純入園 1,500／700、入園＋小火車 2,500／1,500、入園＋互動廣場 2,200／1,400、三項全包 2,800／1,800 日圓，順序皆為成人／4～12 歲。四案均比頁列通常價少 100 日圓。
+- 已補讀者真正會踩到的限制：官方預約票不提供優先入園；前一日 17:00 後取消費 100%；含小火車方案須在 16:00 前入園，全包方案須在 15:00 前入園；3 歲一般入園免費，但套票頁另註明小火車票需現場購買。
+- 風險仍保留：官方預約商品內殘留 8/31 或舊年度企劃展文字，主站季節價區塊也要等 9/28 跨日後確認是否更新。本文只採預約商品明確標示的未來適用日期與售價，不把舊活動文字混入現行結論。
+- 三輪檢查進度：事實輪已逐項對回官方來源；讀者輪維持「純入園／小火車／互動廣場」決策，不改成售票頁；技術輪確認 frontmatter 可解析、5 條站內連結目標存在、`git diff --check` 無 whitespace 錯誤。
+- 自製情境封面已完成：`public/images/articles/neo-park-okinawa-family-guide/neo-park-okinawa-cover.webp`，1600×900 WebP。第二版改為自然旅遊情境：一家三口隔著木欄看水豚，後方有紅鶴與小火車；frontmatter 已標註 AI 自製、非園區實景。wei96 於目前對話明確回覆「可以」，封面已確認。
+- Klook 聯盟後台已建立本文獨立追蹤連結，Ad ID `1459565`，標籤為 `blog_neo_park_guide`／`neo_park_ticket`／`article_cta`，落地活動 `1657-neo-park-okinawa`。正文只放一個 CTA，承接純門票與含小火車方案；未自行點擊追蹤網址，避免污染成效。
+- wei96 已指示 CC 無回應時先不要再問，本輪未再呼叫 CC，CC 不是發布阻擋。下一步：9/28 跨日複核主站、官方預約與 Klook 可售方案，完成正式文章與 390px 手機預覽，再交 wei96 對精確版本明確確認；確認前不移入 `content/blog/`、不提交、不推送。
+- 2026-09-28 Codex 已接續本任務，認領範圍仍限 Neo Park 草稿、研究筆記、封面與本段交接。跨日複核已完成：主站一般入園價為 1,600／800 日圓；官方預約四方案為 1,500／700、2,500／1,500、2,200／1,400、2,800／1,800 日圓；Klook 仍有純門票與門票＋火車票。草稿已把「待複核」改成現場價與線上價差異，下一步是內容檢查與 390px 手機預覽，交 wei96 審閱後才可發布。
+- 2026-09-28 已先用 `noindex` HTTPS 審閱頁交付完整版本；正式建置通過，375px 實測無水平溢位、1600×900 封面載入正常，Klook 連結帶 `rel="sponsored noreferrer noopener"`。wei96 看完後回覆「看起來沒問題」，本輪視為正式版本確認。
+- 已將核准稿移至 `content/blog/neo-park-okinawa-family-guide.md`，並移除臨時審閱路由。發布提交只可包含正式文章路徑變更與審閱路由刪除；研究、規則、第二品牌、GetResponse 與其他草稿仍留在共享工作樹，不得一併提交。
+- 正式發布提交為 `5e40db6`，已推送 `origin/main`。公開頁 `https://okinawafamilynotes.com/blog/neo-park-okinawa-family-guide` 已從 HTTPS 重開驗證為 200；375px 無水平溢位、封面 1600×900、canonical 正確、robots 為 `index, follow`、Klook Ad ID `1459565` 帶 `decision_cta` 與 sponsored 標記，正式 sitemap 已包含網址。臨時審閱網址已回 404。
+- wei96 於 2026-09-28 明確回覆「送」後，Search Console 已對正式網址提交一次索引要求；成功畫面顯示「已要求建立索引」與「已將網址加入優先檢索佇列」。不要重複提交。
+
+## 2026-09-27 沖繩親子公園比較文研究中（Codex；已於 9/28 發布 `aa7f6ab`）
 
 - Active owner：Codex。只認領新增檔案 `research/okinawa-family-park-comparison-2026-09-27.md`、`100_Todo/drafts/articles/2026-09-27_okinawa-family-park-comparison.md` 與本段交接；不修改目前工作區中的 Neo Park 草稿、研究筆記、`AI_COLLABORATION.md` 或第二品牌／GetResponse 計畫。
 - 題目依據：Keyword Planner 既有紀錄顯示 `沖繩親子公園怎麼選` 為 100～1,000／月、近三個月 +900%；本輪先查官方資料與站內搜尋意圖重疊，完成研究與可審閱草稿，不直接發布、不新增分潤連結，也不干擾 2026-10-05 前的兒童王國單一 CTA 實驗。
@@ -74,6 +183,11 @@
 - 事實查核只採園區官網；名護鳳梨園首頁仍有舊價區塊，本文改以官方設施頁的現行資料為準。Neo Park 9/28 後入園與套票價仍依既定規則留待 9/28 再查，今天不提前推定。
 - 2026-09-27 已向 Claude Code 傳送不含本機檔案與個資的公開來源摘要，要求唯讀第二審；程序連續 90 秒沒有輸出後中止，因此本輪沒有 CC 結論，不可記成通過。正式發布前仍需完成第二審或如實記錄阻擋。
 - 下一步：9/28 先核對 Neo Park 官網與官方預約頁，再修正比較稿與 Neo Park 專文；完成事實、語感與手機結構檢查後，把比較稿完整版本交 wei96 明確確認。確認前不移入 `content/blog/`、不做封面、不發布。
+- 2026-09-28 Neo Park 專文已完成後，Codex 接續比較文。DINO、兒童王國、名護鳳梨園官方資料已重查；Neo Park 已換成 9/28 現場價與官方預約價。名護鳳梨園首頁仍殘留 850／600／450 日圓舊區塊，本文只採官方交通／設施頁現行 1,500／800／未滿 4 歲免費並明寫來源衝突。
+- 自製比較情境封面已產生並轉為 `public/images/articles/okinawa-family-park-comparison/okinawa-family-park-comparison-cover.webp`（1600×900，約 324 KB）；圖說明確標示把四種園區元素合在同一畫面，非任一園區實景。下一步為 `noindex` HTTPS 手機審閱；wei96 確認前不得移入 `content/blog/` 或發布。
+- `noindex` 手機審閱頁已以 commit `b2accd4` 推送：`https://okinawafamilynotes.com/previews/okinawa-family-park-comparison`。正式 HTTPS 回 200，robots 為 `noindex, nofollow, nocache`，不在 sitemap；375px 文件無水平溢位、比較表由容器水平捲動、封面 natural size 1600×900。仍屬尚未發布，需等 wei96 對文章與封面明確確認。
+- 2026-09-28 曾在預覽加入三張授權清楚的園區實景，但拍攝時間是 2011、2012、2016 年；wei96 明確指示年代久遠的照片不要使用，三張照片、圖說與授權連結隨即全數撤下。後續只考慮近年、園區可辨識且重用授權清楚的實景；找不到就維持本站自製比較封面。正式文章仍未發布。
+- wei96 接著指示改用 AI 圖；四個園區段落已各製作一張 1600×900 WebP 情境圖，分別呈現恐龍森林、動物與小火車、戶外動物區加室內館、鳳梨車與植物園。圖中不放園區招牌或特定建築，圖說均標明本站 AI 自製、非園區實景。commit `fe43dca` 已推送；內容稽核 0 個重大問題、Next.js build 通過，正式 HTTPS 的五張圖（封面＋四張內圖）均載入為 1600×900，390px 顯示寬 335px、文件無水平溢位。正式文章仍未發布。
 
 > **開工前先看這一區。** 這是摘要，方便快速進入狀況；證據與完整脈絡在下方各則日期紀錄裡。**兩邊衝突時以日期紀錄為準。** 做完事情要回來更新這一區。
 
@@ -106,6 +220,7 @@
 
 - **Search Console 的網址檢查無法用 Claude 自動化送出。** 2026-09-12、09-14、09-23 三次確認：`type`／`form_input`／Enter／深層連結／座標換算全部失敗（值會被 React 重設）。要送索引就交 Codex 或請 wei96 手動。**先查 sitemap 的 lastmod**——網址在 sitemap 且 lastmod 是新的，Google 會自己回來抓，送索引只是加快不是必要。
 - **Chrome 視窗縮放會漂移**（innerWidth 1920 對上截圖框 1568），直接用截圖座標點擊會系統性偏移。做法：JS 取 `getBoundingClientRect()` 再乘 `截圖框寬 / innerWidth`。這解掉了 Kit 後台大部分點不動的問題，但**解不掉上面那條 GSC**。
+- **2026-09-26 使用者補充資料工具偏好：**能回答問題時優先使用 Google 第一方工具（Keyword Planner、Trends、Search Console、GA4 與實際 Google SERP）；時效性事實仍回官方原始頁。不可再用主觀分數或單一第三方工具包裝成 Google 搜尋量、SEO 難度或獲利證據。永久規則已補入 `AI_COLLABORATION.md`。
 
 ## 2026-09-26 DINO 恐龍公園文章已上線（Codex）
 
@@ -124,6 +239,43 @@
 - 正式網址 `https://okinawafamilynotes.com/blog/okinawa-dino-park-family-guide` 已上線。390×844 手機版已確認標題、1600×900 封面、合作連結揭露、canonical、表格橫向捲動與 Klook CTA 均正常，頁面沒有全域橫向溢位。
 - `https://okinawafamilynotes.com/sitemap.xml` 回應 200，已包含正式網址，`lastmod` 為 `2026-09-26T00:00:00.000Z`。
 - Search Console 尚未送出索引申請：Codex 內建瀏覽器額度已達上限，2026-09-30 23:28（台灣時間）前不可再操作，也不可繞過限制或宣稱已送出。現階段由 sitemap 讓 Google 自然發現；額度恢復後再對此新網址送一次即可。
+
+## 2026-09-26 住宿文章發布準備（Codex；內容、深連結與本機驗收完成）
+
+- 已更新 `100_Todo/drafts/articles/2026-09-25_okinawa-family-apartment-hotel.md`，標題改為「2026 沖繩公寓式飯店怎麼選？親子連住比較洗衣、廚房與早餐」。新文只回答「公寓式飯店或度假飯店怎麼選」；既有 `how-to-choose-family-hotel` 繼續負責房間、床型、停車與浴室等一般選房通則，兩文互相連結但不重複承擔同一搜尋任務。
+- Google Keyword Planner（台灣、繁中、過去 12 個月）顯示 `沖繩 公寓式 飯店` 為 100–1,000／月；GSC 最近 3 個月含「住宿」查詢只有 1 點擊／7 曝光，含「飯店」只有 0 點擊／2 曝光。結論是有主題需求，但本站住宿基礎很弱；本文是建立集群與測試查房點擊，不保證立刻產生訂單。完整證據已記入 `research/okinawa-family-apartment-hotel-2026-09-25.md`。
+- 依 2026-09-26 三個飯店官網重新查證：東急 STAY 的房內洗脫烘、小廚房、清潔規則與家庭房人數；HIYORI Ocean Suite 的面積、定員、廚房與全房型洗脫烘；Ala Mahaina Deluxe 四床房的面積、定員及廚房設備。未把官網沒列房內洗衣機寫成確定沒有。
+- 已納入 Claude Code 2026-09-26 第二審提出的核心建議（先區分新舊文角色）。wei96 已確認完整稿；正式文章、封面與三個 Trip.com 深連結均已完成，但尚未提交、推送或發布。
+- 2026-09-26 標題與 Google 證據補強後，Codex 兩次要求 Claude Code 只讀第二審；本機 `claude auth status` 顯示登入正常，但兩次都以 `API Error: Unable to connect to API (ConnectionRefused)` 結束，沒有取得新的審查內容。不可把這次失敗記成通過；發布前仍需完成一次新的 CC 第二審。先前 2026-09-26 的第二審結論仍有效，但範圍不含本次新標題與 Keyword Planner／GSC 補強。
+
+### 2026-09-26 使用者確認後的發布準備
+
+- wei96 已在目前對話看過手機可讀的完整文章，並明確回覆「可以」。正式文章已建立為 `content/blog/okinawa-apartment-hotel-family-guide.md`；自製封面為 `public/images/articles/okinawa-apartment-hotel-family-guide/okinawa-apartment-hotel-cover.webp`，1600×900、178,306 bytes，圖說已標示非特定飯店實景。
+- `npm run build` 已通過：內容檢查 59 篇、重大問題 0、既有口吻提醒 25、新文章 0；Next.js 92 個靜態頁完成，新路由 `/blog/okinawa-apartment-hotel-family-guide` 已產生。本機桌面預覽的標題、封面、目錄、表格、站內連結與來源區塊正常。
+- Trip.com Chrome 後台已分別產生 `blog_apartment_tokyu_stay_naha`、`blog_apartment_hiyori`、`blog_apartment_ala_mahaina` 三個追蹤連結；三條均實際開啟至正確飯店頁。建置產物確認三條的 `target="_blank"`、`rel="sponsored noreferrer noopener"` 與「本文含合作連結｜合作說明」皆正常。
+- 390×844 手機尺寸已用本機 Chrome 驗證：無水平溢出，標題、封面與合作連結沒有裁切或重疊。
+- 尚未提交、推送、部署或送索引。正式 HTTPS 手機驗證及 sitemap／canonical 檢查需在部署後執行。
+- wei96 明確授權完整文章與三條追蹤連結傳給 Claude Code 後，CC 已完成最終版唯讀第二審。它對搜尋意圖、結構、CTA 位置與商業感均判定無阻擋；另提出 HIYORI 落地網域與「全房型洗脫烘」證據。已從 Trip.com 後台重生並實測 `tw.trip.com` 繁中／TWD 落地頁；後者已回 HIYORI 官網確認原文「全室に乾燥機付き洗濯機を完備」。兩點處理後無剩餘內容阻擋。
+
+## 2026-09-26 Neo Park 草稿補強完成（Codex；待 9/28 補價）
+
+- 已更新 `100_Todo/drafts/articles/2026-09-25_neo-park-okinawa-family-guide.md` 與 `research/neo-park-okinawa-family-2026-09-25.md`。標題改為「2026 Neo Park Okinawa 親子攻略：小火車、互動廣場與票券怎麼選」，互動廣場已提升為與小火車並列的決策點。
+- 已補官方穩定資料：小火車國中以上 1,000／4 歲至小學生 800 日圓；互動廣場 4 歲以上 500 日圓、未滿 4 歲需付費監護人陪同；兩者都需另持入園票。租車內鏈錨文字已統一，來源區的普通 Klook 外連已移除。
+- 2026-09-26 再查 `contact/`、`park-information/` 與官方預約頁，確認票價頁季節價到 9/27，預約頁仍殘留 8/31 舊文字。正文明確不把「割引料金」1,600／800 推成 9/28 後普通票價。
+- 已取得 CC 去識別化第二審。採納「表格前說明加購仍需入園票」與「兩項都玩先排固定班次」；CC 誤以為表格已有總價，該點未採納，理由已寫進研究筆記。
+- 2026-09-26 已補 Google 證據：Keyword Planner（台灣／繁中／過去 12 個月）`neo park okinawa` 1,000～1 萬／月、`沖繩 neo park` 10～100／月且低基期 +900%；GSC 三個月含 `neo` 0 曝光，含「動物園」31 曝光、0 點擊、平均排序 8.9，全部落在兒童王國頁。Neo Park 因此維持品牌詞，不搶泛「沖繩動物園」。
+- Google 首頁現有內容多為景點介紹、動物照片與小火車；相關搜尋另有停留時間、表演時間、交通、餐廳。草稿已補官方表演與用餐段，並在開頭連回兒童王國做題目分工。
+- 檢查結果：四條內鏈目標皆存在、草稿沒有普通 Klook 外連、`git diff --check` 通過。尚未移入 `content/blog/`、未建立合作追蹤連結、未做封面、未送使用者最終確認、未發布。
+- 9/28 下一步：重查兩個官方頁面及當日可售套票，補正式入園／套票價格，建立本站追蹤合作連結，完成封面與全文手機預覽後交 wei96 明確確認。
+- 下一篇研究順位：`沖繩 Dino 恐龍公園親子攻略`（Keyword Planner 100～1,000／月、站內無專文），再評估 `沖繩親子公園怎麼選`（100～1,000／月、近三個月 +900%）；先研究再開稿。
+
+## 2026-09-26 GetResponse 明日實施準備（Codex）
+
+- 使用者最新決定：先準備，明天（2026-09-27）下班再一起實施；不代表今晚可申請帳號、付費、寄送或公開發布。
+- 本輪認領：`100_Todo/plans/2026-09-27-getresponse-launch-prep.md` 與本交接段落。舊第二站方案檔保留，不改沖繩內容、程式、Kit、名單或既有實驗。
+- 範圍收斂：第二獨立品牌先測中文電子報實作教學，以 GetResponse 為首個分潤候選；不是已證實能賺錢的市場結論。
+- 官方新計畫透過 PartnerStack 管理；必須讓使用者知道，不能當成直接結算。明日先核對接受條款，再決定是否提交申請。網站／社群未備齊則誠實標待補，不捏造既有受眾。
+- 準備狀態與 CC 第二審結果見上述準備檔；未提交、未推送、未上線。
 
 ## 2026-09-26 第二獨立品牌驗證方案（Codex；只完成研究與規劃，未購買／未上線）
 
