@@ -1,5 +1,23 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-05 福岡景點文補紅精靈地磚照（Claude Code；已發布，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。認領 `content/blog/fukuoka-family-attractions-guide.md` 與新增 `public/images/articles/fukuoka-real-photos/kawabata-dokinchan-tile.jpg`。
+- 12/2 那批 19 張裡唯一沒有地點的紅精靈地磚照：wei96 12/5 問 ChatGPT 後得知在川端通商店街。GPT 引用的博多經濟新聞 2014 年報導（52 塊、37 處）找不到原文，數字未核實、不寫進文章；只寫「川端通商店街地上有麵包超人角色地磚」。商店街概況依福岡縣《グラフふくおか》2020 春號（博多 Riverain 到 Canal City、約 400 m 拱廊）。
+- 改法：景點文櫛田神社小節第一段後加一段話＋地磚照（原檔 `tmp/fukuoka-icloud-2026-12-02/72291ADF…jpeg`，轉正、899×1200、無 EXIF）。`content:audit:strict` 0 重大問題；375px 實測無橫向溢位、照片載入、圖說顯示正確。截圖 `100_Todo/projects/2026-12-05_福岡12月預覽/4-景點文紅精靈地磚.jpg`。19 張照片至此用了 18 張（只剩與已用那張幾乎相同的第二張小廚房）。
+- 2026-12-06 wei96 回覆「推」。`updated` 改 2026-12-06；`npm run build` 通過；commit `b8bb42e` 只含景點文、地磚照與 `image-sizes.json` 該筆（12 月封面與他人的沖繩 png 那兩筆未提交），已推送 `origin/main`。正式站驗證：頁面與照片 200、canonical 正確、`article:modified_time` 與 sitemap lastmod 為 2026-12-06。既有已索引網址，Google 不重送；`indexnow.mjs` 送 Bing 回應 200。
+- 另查：福岡市官方照片庫（showcase.city.fukuoka.lg.jp，免申請、標「写真提供：福岡市」）的聖誕燈飾照都是 2006–2014 年，沒有聖誕市集照；12 月文封面維持 AI 圖。
+
+## 2026-12-05 福岡 12 月親子攻略（Claude Code；草稿中，未發布）
+
+- Active owner：Claude Code。認領新草稿 `100_Todo/drafts/articles/2026-12-05_fukuoka-december-family-guide.md`、研究筆記 `research/fukuoka-december-family-2026-12-05.md`、新圖片資料夾 `public/images/articles/fukuoka-december-family-guide/` 與本段交接。不修改既有 6 篇福岡正式文章、共用元件或工作區其他未提交變更。
+- 選題理由：Bing AI Performance（12/3）沖繩「12 月」文被 Copilot 引用 33 次、全站第二；福岡 6 篇都不是季節題。wei96 於 12/5 同意先寫這篇，其他福岡題目等 12/17 前後看 Search Console 與 Bing 數據再決定。
+- 依文章審核規則：完整草稿與手機預覽先給 wei96 看，明確說可以發布前不移入 `content/blog/`、不提交文章、不推送。
+- 2026-12-05 草稿完成、待 wei96 審閱。內容：氣象廳平年值（12 月均溫 9.1°C、最高 12.6、最低 5.8；降雪 ≥1cm 日數 0.1）與穿著；聖誕降臨節 4 會場（博多站前 11/7–12/25、天神市役所 11/14–12/26、天神中央公園 11/12–12/25、大名 Garden City 11/13–12/25，皆免費）；光の街・博多燈飾到 1/11；福岡塔燈飾 11/20–12/25；海之中道蠟燭夜 6 天；年末年始休館表（麵包超人 12/31、1/1 休；動植物園與科學館 12/28–1/1 休；海之中道 12/29、12/31、1/1 休；海洋世界海豚秀 1/12–4/9 暫停；博多阪急 1/1 休）；太宰府與筥崎宮正月開放時間。全部來源與查不到的項目（地鐵年末年始班表未公告、十日惠比須官網連不上）記在研究筆記。
+- 封面：先誤用 W-AI 點數生了一版（1024 px，已被覆蓋）；wei96 指出應用自己的 GPT，改用本機 Codex（`codex exec`）重生 1536×1024，背影家庭聖誕市集情境圖，無可讀文字或品牌，裁成 1600×900 JPG（約 260 KB）。coverCaption 標明 AI 情境示意圖。wei96 不採用 2018 年的 Wikimedia CC BY-SA 實拍（太舊）；2025 年找不到授權清楚的照片。
+- 檢查：暫放 `content/blog/` 跑 `content:audit:strict` 0 個重大問題、本篇無口吻提醒；本機 next dev 375px 實測 scrollWidth=375、4 個表格不超寬、圖片無失效、文內連結全開新分頁、1 個 h1。發現表格儲存格內粗體在手機卡片版會被拆開，已全部移除。預覽後已移出 `content/blog/`。手機截圖在 `100_Todo/projects/2026-12-05_福岡12月預覽/`（不提交）。尚未跑完整 `npm run build`（發布前要跑）。
+- 發布前待辦：wei96 核可 → 依 AI_COLLABORATION 需 Codex 第二審（或 wei96 明說免審）→ 移到 `content/blog/fukuoka-december-family-guide.md` → build → 只提交文章、封面、image-sizes 該筆 → 推送 → 驗證正式站 → Search Console 送索引＋`npm run indexnow`。
+
 ## 2026-12-04 OTS 個資事件：租車相關 7 篇補更新說明（中文 6、英文 1）（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。認領 `okinawa-rental-car-family-guide`、`ots-rental-car-typhoon-guide`、`okinawa-car-seat-rental-guide`、`okinawa-rental-car-insurance-noc-guide`、`okinawa-rental-car-pickup-return-guide`、`okinawa-typhoon-family-travel-guide`、英文 `okinawa-child-car-seat-rental-guide` 與本段交接。`okinawa-rental-car-family-guide` 原由 Codex 11/15 認領（Trip.com 點擊頁轉換，已於 `0b3588a` 發布、工作區無改動），依 wei96「有掛 Codex 的先轉交 Claude Code」接手；Trip.com 追蹤連結與 CTA 位置未動。
