@@ -2,7 +2,7 @@
 title: "2026 沖繩美國村停車場免費嗎？可以玩多久、營業到幾點、親子怎麼排"
 description: "美國村免費停車場在哪、通常開到幾點？帶小孩逛街吃飯抓 2～3 小時，看日落加晚餐抓 3～4 小時。整理活動日停車提醒、尿布台、推車與那霸交通。"
 date: "2026-09-15"
-updated: "2026-11-03"
+updated: "2026-12-07"
 category: "親子景點"
 tags: ["沖繩美國村", "美國村停車", "北谷住宿", "沖繩親子景點", "沖繩中部"]
 coverImage: "/images/articles/okinawa-american-village-family-guide/american-village-cover.webp"
@@ -17,11 +17,13 @@ coverCreditText: "本站 AI 生成情境示意圖"
 
 這篇寫給帶 0 到 12 歲孩子、第一次去美國村的家庭。行程資訊依北谷町、觀光協會、商場、巴士與飯店的官方資料整理；文內煙火照片為本站實拍。營業時間、班次和價格會變動，出發前請再確認。
 
-## 想看煙火先看公告：11 月不要把美國村排成固定有煙火
+## 想看煙火：2026 年 12 月每週六 20:00，聖誕節前後再加兩場
 
 美國村本身不用門票，最適合排在傍晚到晚上：先停車、吃飯，再沿海邊散步看日落。若孩子還有精神，才把海灘或逛街當成加碼，不要一開始就排成一定要走完全區。
 
-2026 年 Seaport Chatan Carnival 的固定場次在 7 到 9 月，10 月 2、9、16、23、30 日只是遇到延期時才會使用的備用日。這一輪日期已結束，**11 月的行程不要因為預期固定煙火而特地留到晚上**。之後若有單次活動或臨時施放，仍以北谷町觀光協會的當期公告與 Instagram 為準；官方列出的施放時間通常是晚上 20:00、約 3 分鐘。
+北谷西海岸（Depot Island 周邊）的煙火由當地業者合辦，2026 年 11 月與 12 月每週六晚上 20:00 施放，觀看免費。**12 月的日期是 5、12、19、26 日（週六），再加上 24 日聖誕夜與 25 日聖誕節**。下雨照常施放，強風等天候不佳時可能取消。
+
+夏天的 Seaport Chatan Carnival（7 到 9 月）是另一個活動，今年已結束。2027 年 1 月以後的日期還沒公告，北谷 DMO 的「北谷 DO」網站通常在前一個月底公布下個月的施放日，出發前再確認一次。
 
 ![美國村海邊夜空中的金色煙火，海面映出光影](/images/articles/okinawa-october-family-guide/american-village-fireworks-main.jpg "美國村海邊煙火。本站實拍；活動日期與施放狀況請以當期公告為準。")
 
@@ -230,7 +232,8 @@ coverCreditText: "本站 AI 生成情境示意圖"
 
 本次 2026 年 11 月更新特別核對以下官方資料：
 
-- 2026 年晚間活動與停車資訊：[Seaport Chatan Carnival 官方公告](https://www.okinawa-americanvillage.com/seaport-chatan-carnival%E9%96%8B%E5%82%AC%EF%BC%81/)
+- 2026 年 12 月煙火日期：[北谷 DO（北谷 DMO）12 月北谷花火公告](https://www.chatan-do.com/%EF%BC%91%EF%BC%92%E6%9C%88%E5%8C%97%E8%B0%B7%E8%8A%B1%E7%81%AB/)
+- 2026 年夏季晚間活動與停車資訊：[Seaport Chatan Carnival 官方公告](https://www.okinawa-americanvillage.com/seaport-chatan-carnival%E9%96%8B%E5%82%AC%EF%BC%81/)
 - 那霸機場與北谷之間的交通：[北谷町觀光協會 2026 年交通更新](https://chatantourism.com/info/%E3%80%90%E2%80%BB1-17%E3%83%90%E3%82%B9%E6%83%85%E5%A0%B1%E6%9B%B4%E6%96%B0%E3%80%91%E5%8C%97%E8%B0%B7%E3%81%A1%E3%82%83%E3%81%9F%E3%82%93%E2%87%94%E7%A9%BA%E6%B8%AF%E3%82%A2%E3%82%AF%E3%82%BB/)
 
 
@@ -247,7 +250,7 @@ coverCreditText: "本站 AI 生成情境示意圖"
 - AEON 北谷店：[永旺琉球官方店鋪頁](https://www.aeon-ryukyu.jp/store/aeon/chatan/)
 - 飯店：[Vessel 花苑沖繩飯店](https://www.vessel-hotel.jp/campana/okinawa/service/family/)、[北谷沖繩海灘塔飯店](https://dormy-hotels.com/resort/hotels/okinawa/kids/)（停車費：[JTB](https://www.jtb.co.jp/kokunai-hotel/htl/8713001/)、[阪急交通社](https://www.hankyu-travel.com/kokunai/facility/detail/htl1535.php)）、[沖繩北谷希爾頓度假飯店停車公告](https://chatan.hiltonjapan.co.jp/news/detail/6344)
 
-最後查核：2026 年 11 月 3 日。本文依官方與業者資料查核，部分資訊另以其他來源交叉比對。營業時間、班次、票價與飯店規定會變動，出發前請以官方公告為準。
+最後查核：2026 年 11 月 3 日；煙火日期於 2026 年 12 月 7 日更新。本文依官方與業者資料查核，部分資訊另以其他來源交叉比對。營業時間、班次、票價與飯店規定會變動，出發前請以官方公告為準。
 
 ## 下一步閱讀
 

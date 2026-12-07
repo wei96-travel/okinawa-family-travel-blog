@@ -1,5 +1,13 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-07 北谷煙火日期修正：美國村、12 月攻略（Claude Code；已發布，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。wei96 以快速碼「1」接手；交接檔 11/22 段記錄「美國村 11 月煙火小標 12 月後需依公告更新」，本輪處理。只認領 `content/blog/okinawa-american-village-family-guide.md`、`content/blog/okinawa-december-family-guide.md` 與本段交接。
+- 發現原文寫錯：11/3 版只看觀光協會的 Seaport Chatan Carnival（7–9 月），寫成「11 月不要排成固定有煙火」。北谷 DMO「北谷 DO」10/27 公告：當地業者合辦的西海岸煙火 11 月每週六（7、14、21、28）、12 月 5、12、19、26 日與 24、25 日，皆 20:00、觀看免費、雨天照常、強風可能取消。
+- 美國村文：小標與段落改成 12 月日期，Carnival 註明是另一個夏季活動；1 月以後未公告。12 月攻略：原句「美國村周邊可以保留晚餐、散步與摩天輪其中一項」有錯（摩天輪 2022 年已拆），改寫並在北谷排法加一行煙火日期。兩篇加來源、`updated: "2026-12-07"`。
+- 建置 0 個重大問題。
+- 下一步：12 月底看「北谷 DO」是否公告 1 月煙火，更新兩篇；12/26 以後 12 月攻略的煙火日期會全部過期。
+
 ## 2026-12-06 Codex 未提交沖繩工作整理（Claude Code；已完成，認領已釋出）
 
 - wei96 指示：「之前 codex 的沖繩看看有哪些需要整理 或是問一下codex 沒問題就把該要處理的都處理」。Claude Code 先以 `codex exec --sandbox read-only` 請 Codex 對照自己的對話紀錄逐項回答來源、核可與建議；Codex 回覆目前沒有進行中、不能碰的工作。
