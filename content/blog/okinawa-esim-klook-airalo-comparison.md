@@ -89,6 +89,8 @@ Klook 目前說明，連上海外網路後才開始計算效期；Airalo 也建�
 
 eSIM 不會替旅行解決所有問題，但出發前先裝好、落地前確認行動數據切換方式，會讓抵達那一刻少掉很多手忙腳亂。
 
+不想另外留 Email 的話，這份 [沖繩 eSIM 出發前設定檢查表](/checklist/okinawa-esim-setup-card) 可以直接開啟，照著出發前、抵達後和連不上網時的順序逐項確認。
+
 ## 相關閱讀
 
 - [2026 沖繩 eSIM 怎麼選？帶小孩自駕先確認手機、流量與設定](/blog/okinawa-esim-family-guide)

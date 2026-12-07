@@ -129,6 +129,8 @@ Klook 的 eSIM 說明也把「選取正確 eSIM」、「開啟數據漫遊」、
 
 eSIM 的用途很單純：孩子想上廁所、找不到停車場或臨時改雨天備案時，地圖還能正常使用。把它當成出發前的一個小檢查，通常比到機場才比價省事。
 
+不想另外留 Email 的話，這份 [沖繩 eSIM 出發前設定檢查表](/checklist/okinawa-esim-setup-card) 可以直接開啟，照著出發前、抵達後和連不上網時的順序逐項確認。
+
 ## 相關閱讀
 
 - [沖繩那霸機場到市區怎麼去？帶小孩選單軌、巴士、計程車還是租車](/blog/okinawa-naha-airport-to-city-family-guide)

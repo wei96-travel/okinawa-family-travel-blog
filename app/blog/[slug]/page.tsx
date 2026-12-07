@@ -20,9 +20,6 @@ export const dynamicParams = false;
 
 // 哪一篇文章配哪一份誘餌。沒列到的沿用預設的租車證件檢查表。
 const newsletterOfferBySlug: Record<string, NewsletterOffer> = {
-  "okinawa-esim-family-guide": "okinawa_esim_setup_card",
-  "okinawa-esim-klook-airalo-comparison": "okinawa_esim_setup_card",
-  "okinawa-yui-rail-family-guide": "okinawa_esim_setup_card",
   "okinawa-typhoon-family-travel-guide": "okinawa_typhoon_action_card",
   "okinawa-rainy-day-family-spots": "okinawa_typhoon_action_card",
   "okinawa-naha-rainy-indoor-decision-guide": "okinawa_typhoon_action_card",
@@ -39,9 +36,12 @@ const newsletterOfferBySlug: Record<string, NewsletterOffer> = {
   "okinawa-baby-supplies-shopping-guide": "okinawa_baby_supplies_shopping_card"
 };
 
-// 福岡文章不顯示沖繩專用的電子報表單。
+// eSIM 檢查表改為公開閱讀，不再以 Email 當成取得條件。
 const newsletterExcludedSlugs = new Set([
-  "fukuoka-first-time-family-stay-guide"
+  "fukuoka-first-time-family-stay-guide",
+  "okinawa-esim-family-guide",
+  "okinawa-esim-klook-airalo-comparison",
+  "okinawa-yui-rail-family-guide"
 ]);
 
 const protectedOriginalImagePathsBySlug: Record<string, string[]> = {

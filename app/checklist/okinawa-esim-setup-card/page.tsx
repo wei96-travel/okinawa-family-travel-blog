@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { NewsletterFunnelTracker } from "@/components/newsletter-funnel-tracker";
 
 export const metadata: Metadata = {
   title: "沖繩 eSIM 出發前設定檢查表",
-  description: "訂閱者專用的沖繩 eSIM 出發前設定檢查表。",
+  description: "沖繩 eSIM 出發前、抵達後與連不上網時可直接使用的設定檢查表。",
   robots: { index: false, follow: false },
   alternates: { canonical: "/checklist/okinawa-esim-setup-card" }
 };
@@ -74,10 +73,9 @@ function CheckBox() {
 export default function OkinawaEsimSetupCard() {
   return (
     <div className="bg-[#fbf6ee]" data-standalone-doc>
-      <NewsletterFunnelTracker eventName="lead_magnet_delivery_view" leadMagnet="okinawa_esim_setup_card" />
       <header className="doc-cover bg-[#34302b] text-[#f6efe4]">
         <div className="mx-auto max-w-3xl px-5 py-14 sm:px-8 sm:py-16">
-          <p className="text-xs font-semibold tracking-[0.22em] text-[#d9b98c]">訂閱者專用文件</p>
+          <p className="text-xs font-semibold tracking-[0.22em] text-[#d9b98c]">免費公開檢查表</p>
           <h1 className="mt-4 text-3xl font-bold leading-tight sm:text-[2.6rem]">沖繩 eSIM 出發前設定檢查表</h1>
           <p className="mt-5 max-w-xl text-sm leading-7 text-[#ded5c6] sm:text-base sm:leading-8">
             這份表只處理一件事：讓你在出發前、落地後和連不上網時，都知道先做哪一步。導航、租車聯絡、飯店查詢不再卡在第一個設定。
