@@ -6,7 +6,7 @@
 - 已提交：`AGENTS.md` 手機模式規則（wei96 9/27 要求記錄）、`AI_COLLABORATION.md` Evidence tool priority（wei96 9/26 要求）、本交接檔先前未提交的各段、Neo Park 研究補充與 5 份已發布文章的研究筆記（沖繩 12 月、賞鯨兩份、預算、福岡機場；狀態行改成已發布並附 commit），以及福岡 12 月研究筆記。Trip.com、沖繩 12 月、賞鯨、Neo Park、公園比較文 5 段標題改成已發布。
 - 移出 public：沖繩 12 月封面原始 PNG（2.6 MB，正式文用 JPG）移到 `100_Todo/projects/2026-11-14_沖繩12月封面原圖/`（不提交），`image-sizes.json` 重產後已無該筆。
 - 移到 Windows 資源回收筒（可救回）：已發布文章的 7 份舊草稿副本、3 份未發布草稿（美麗海更新、兒童王國 10 月更新已由 `0369b41`、`8c5e531` 併入正式文；三景點購票決策稿未核可且票價已過期）、未採用的 `app/previews/onna-hotel-cards/` 預覽路由。
-- **刻意未動，等 wei96 決定**：eSIM 檢查表改成公開閱讀（`app/blog/[slug]/page.tsx`、`app/checklist/okinawa-esim-setup-card/page.tsx`、兩篇 eSIM 文各加一段）。Codex 10/21 做完後請 wei96 回「推」才上線，紀錄裡沒有這個「推」。
+- eSIM 檢查表改成公開閱讀（`app/blog/[slug]/page.tsx`、`app/checklist/okinawa-esim-setup-card/page.tsx`、兩篇 eSIM 文各加一段）：Codex 10/21 做完未取得「推」；wei96 於 2026-12-07 回覆「推」，建置 0 個重大問題，commit `fd1ec32` 已推送。正式站驗證：檢查表頁顯示「免費公開檢查表」、仍為 noindex、375px 無橫向捲動；兩篇 eSIM 文各有 1 個檢查表連結；兩篇 eSIM 文與單軌文都不再顯示 eSIM 電子報誘餌。
 - 保留不動：`research/2026-10-17-onna-stay-conversion-brief.md`（恩納轉換構想未核可）、根目錄 `.weini-site-*`、`.weini-steamer-publish/`、`.tools/`、`000_Agent/`、`work/`、`100_Todo/previews/`、`100_Todo/drafts/social/`、`100_Todo/plans/2026-09-2*`。這些都不該進 Git，也沒有被 `.gitignore` 排除，提交時只 stage 明確路徑。
 
 ## 2026-12-05 福岡景點文補紅精靈地磚照（Claude Code；已發布，認領已釋出）
