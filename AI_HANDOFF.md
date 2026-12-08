@@ -1,5 +1,13 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-08 高引用 7 篇過期資訊掃描：兒童王國聖誕活動期間改 13:00 開園（Claude Code；已發布，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。wei96「接下來」。認領 `content/blog/okinawa-zoo-museum-family-guide.md`、`content/blog/okinawa-december-family-guide.md`、`content/blog/okinawa-american-village-family-guide.md` 與本段交接。
+- 掃 Bing AI Performance 引用前 7 篇（玉泉洞、12 月、兒童王國、美國村、推車、瀨長島、美麗海時間）找過期日期。玉泉洞、推車、瀨長島、美麗海時間未見過期句。
+- 兒童王國（園方活動頁 `okzm.jp/event/5454/`，12/8 查）：第 31 回 Christmas Fantasy 12/19～12/31 每天 13:00～21:30（最終 21:00），12/31 16:00～25:00；活動票 12/19～30 預售 2,500／當日 2,800 日圓，12/31 3,000／3,500；國中以下免費須家長陪同；年票不可用；動物園與神奇博物館可逛（12/31 除外）。原文寫一般 9:30 開園與 11/23 免費日（已過），改成 12 月段落、表格加一列、票價 FAQ 補例外、線上票段落提醒先問平台；另列 Wonder Christmas 12/12～27。12 月攻略表格補時間票價。美國村日落海灘補一句 12 月到隔年 4 月上旬不能游泳。
+- 建置 0 個重大問題；句型提醒都在其他文章。
+- 下一步：2027/1 初兒童王國恢復一般時間後，把「12 月到明年 1 月」段落改回一般說明；同時看北谷 1 月煙火公告。
+
 ## 2026-12-07 北谷煙火日期修正：美國村、12 月攻略（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。wei96 以快速碼「1」接手；交接檔 11/22 段記錄「美國村 11 月煙火小標 12 月後需依公告更新」，本輪處理。只認領 `content/blog/okinawa-american-village-family-guide.md`、`content/blog/okinawa-december-family-guide.md` 與本段交接。
