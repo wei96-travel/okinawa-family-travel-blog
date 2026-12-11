@@ -1,5 +1,17 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-12 美國村北谷飯店卡片檢查（Claude Code；檢查完成，待 wei96 決定是否替換）
+
+- Active owner：Claude Code。wei96「你開啟吧 用chrome」、「其他的也順便查一查」。認領 `content/blog/okinawa-american-village-family-guide.md`、`naha-family-stay-guide.md`、`onna-family-stay-guide.md`、`fukuoka-family-hotel-candidates.md` 的動態卡片段落與本段交接；未改任何檔案。
+- Chrome 實看正式站（文章 38% 處）：Trip.com 動態卡片 `DB20836293` 輪播的是海堤青年旅館、北谷海濱平房別墅、Rana 北谷海濱公寓、Public Inn Okinawa 等，星等全顯示「undefined」，和親子讀者需求不合；房源由 Trip.com 決定，本站無法指定。
+- 量測缺口：卡片是跨網域 iframe，`TripDynamicHotelBanner` 沒有 `affiliate_click`，GA4 記不到卡片點擊，只能看 Trip.com 後台 `trip_sub1=blog_american_village_dynamic`。GA4 的「0 點擊」只代表文末 3 間飯店文字連結（約 68～72%）沒人點。那霸、恩納、福岡三篇的同款卡片也一樣記不到。
+- 其他同款卡片（12/12 Chrome 實看，每 4 秒輪播一張；星等全部顯示 undefined）：
+  - 那霸住宿文（57%）：牧志站前 Mr.KINJO、KY Apartment、那霸久茂地公寓等小公寓（TWD 1,099～2,074）；這篇沒有其他合作連結，卡片是唯一入口。
+  - 恩納住宿文（57%）：萬麗度假、New Life Beach、Ambition 公寓、海景別墅，大致符合；文內另有 4 個可追蹤連結。
+  - 福岡飯店文（72%）：福岡河畔好日旅館、福之莊博多站南、博多 S-PERIA 等民宿與平價旅館，與文中推薦的日航、Solaria、希爾頓不一致；文內已有 3 個可追蹤按鈕。
+  - 訂房總覽頁 `/okinawa-family-trip-booking`（66%）：區域切換預設那霸，顯示同一組小公寓。
+- 現成替代：`components/chatan-hotel-carousel.tsx`（`{{chatan_hotel_carousel}}`，11/2 `cc4207c` 前用過）列 Vessel、海灘塔、希爾頓、LeQu、希爾頓逸林 5 間親子取向飯店，用 `TrackedAffiliateLink`，GA4 記得到。建議把第 62 行換成它；待 wei96 同意後改、給手機預覽、再推。
+
 ## 2026-12-11 合作入口成效判讀（GA4 affiliate_click）與後續規劃（Claude Code；判讀完成，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。wei96「先做沖繩 然後規劃後面如何」。只讀 GA4，不改文章。完整表格在 `100_Todo/projects/2026-12-11_合作入口成效判讀.md`（不提交）。
