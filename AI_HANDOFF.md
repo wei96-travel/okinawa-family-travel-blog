@@ -1,5 +1,13 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-11 合作入口成效判讀（GA4 affiliate_click）與後續規劃（Claude Code；判讀完成，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。wei96「先做沖繩 然後規劃後面如何」。只讀 GA4，不改文章。完整表格在 `100_Todo/projects/2026-12-11_合作入口成效判讀.md`（不提交）。
+- 11/18～12/10 對比前 23 天：全站瀏覽 2,457 對 2,328（+5.5%），`affiliate_click` 27 對 10（+170%）。汽座 Trip.com 3 次（179 瀏覽）、美麗海 KKday 1、兒童王國 Klook 1／KKday 0、單軌新 KKday 1；推車 0、美國村 0（120 瀏覽）、玉泉洞 0。賞鯨文 12/4 改「先給答案」後 40 瀏覽、Klook 4 次，轉換最好。
+- 決定：兩批入口都保留、不再調位置；2027-01-06 前後用 11/18～1/5 再判讀一次。美國村 0 點擊先查手機上北谷動態飯店卡片（Trip.com 小工具顯示 undefined）。
+- 未做：Trip.com／KKday／Klook 後台需登入，Claude 不代登入；訂單待 wei96 自己看。
+- 規劃的下一步（依序）：沖繩 1 月親子攻略（站上無 1 月文；12 月文瀏覽 4→64、Copilot 引用 33）→ 12/17 看 Search Console／Bing 決定福岡下一篇 → 12/26 後北谷 1 月煙火 → 1/6 兒童王國改回一般時間＋第二次判讀。
+
 ## 2026-12-08 高引用 7 篇過期資訊掃描：兒童王國聖誕活動期間改 13:00 開園（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。wei96「接下來」。認領 `content/blog/okinawa-zoo-museum-family-guide.md`、`content/blog/okinawa-december-family-guide.md`、`content/blog/okinawa-american-village-family-guide.md` 與本段交接。
