@@ -10,7 +10,7 @@
   - 恩納住宿文（57%）：萬麗度假、New Life Beach、Ambition 公寓、海景別墅，大致符合；文內另有 4 個可追蹤連結。
   - 福岡飯店文（72%）：福岡河畔好日旅館、福之莊博多站南、博多 S-PERIA 等民宿與平價旅館，與文中推薦的日航、Solaria、希爾頓不一致；文內已有 3 個可追蹤按鈕。
   - 訂房總覽頁 `/okinawa-family-trip-booking`（66%）：區域切換預設那霸，顯示同一組小公寓。
-- 福岡：wei96 選「保留但放文末當備選」。卡片本來就在 3 個飯店按鈕之後，只改小標與說明（`想看其他價位的福岡住宿`，註明會出現民宿與公寓、本站沒逐間核對兒童規定）。strict 稽核 0 重大問題；本機 375px 預覽 scrollWidth=375。wei96 12/15 回覆「可以」，並同意把 `trip-dynamic-hotel-banner.tsx` 的 fukuoka 說明縮成「房源由 Trip.com 自動輪播，空房和價格依入住日變動。」（只有這篇用 fukuoka 卡片）。`npm run build` 通過、0 重大問題；`updated` 未改。
+- 福岡：wei96 選「保留但放文末當備選」。卡片本來就在 3 個飯店按鈕之後，只改小標與說明（`想看其他價位的福岡住宿`，註明會出現民宿與公寓、本站沒逐間核對兒童規定）。strict 稽核 0 重大問題；本機 375px 預覽 scrollWidth=375。wei96 12/15 回覆「可以」，並同意把 `trip-dynamic-hotel-banner.tsx` 的 fukuoka 說明縮成「房源由 Trip.com 自動輪播，空房和價格依入住日變動。」（只有這篇用 fukuoka 卡片）。`npm run build` 通過、0 重大問題；`updated` 未改。commit `735a6a9` 已推送；正式站驗證新小標、說明與卡片內文都已更新、3 個飯店按鈕仍在、canonical 正確、375px 無橫向捲動；IndexNow 回 200。美國村、訂房總覽頁仍待 wei96 決定。
 - 現成替代：`components/chatan-hotel-carousel.tsx`（`{{chatan_hotel_carousel}}`，11/2 `cc4207c` 前用過）列 Vessel、海灘塔、希爾頓、LeQu、希爾頓逸林 5 間親子取向飯店，用 `TrackedAffiliateLink`，GA4 記得到。建議把第 62 行換成它；待 wei96 同意後改、給手機預覽、再推。
 
 ## 2026-12-11 合作入口成效判讀（GA4 affiliate_click）與後續規劃（Claude Code；判讀完成，認領已釋出）
