@@ -41,7 +41,7 @@ const bannerByDestination = {
   },
   fukuoka: {
     ariaLabel: "Trip.com 福岡飯店即時房型",
-    description: "還沒鎖定哪一間時，可以先看 Trip.com 當下顯示的福岡房型與價格；空房和價格會依入住日變動。",
+    description: "房源由 Trip.com 自動輪播，空房和價格依入住日變動。",
     source:
       "https://tw.trip.com/partners/ad/DB20713639?Allianceid=8075670&SID=305605448&trip_sub1=blog_fukuoka_hotel_banner",
     title: "福岡飯店即時房型"

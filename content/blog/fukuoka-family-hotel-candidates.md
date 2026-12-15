@@ -103,9 +103,9 @@ coverLicenseUrl: "https://showcase.city.fukuoka.lg.jp/en/attention.html"
 
 > [查看 Hilton Fukuoka Sea Hawk 同日期房型與總價](https://tw.trip.com/hotels/fukuoka-hotel-detail-1861358/hilton-fukuoka-sea-hawk/?Allianceid=8075670&SID=305605448&trip_sub1=blog_fukuoka_family_hotel_hilton)
 
-## 再比較更多福岡親子住宿
+## 想看其他價位的福岡住宿
 
-下方可用同一組日期、房數和孩子年齡，再篩更多福岡住宿。
+上面三間都不合適、或想找更省的選擇時，下面是 Trip.com 自動輪播的福岡房源，會出現民宿、公寓和平價旅館。這些不是本站挑過的親子飯店，同床、嬰兒床和床寬規定沒有逐間核對，訂房前請先看該間的兒童入住說明。
 
 {{trip_dynamic_hotel_banner:fukuoka}}
 
