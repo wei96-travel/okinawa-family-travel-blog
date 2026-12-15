@@ -1,5 +1,10 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-15 沖繩 1 月親子攻略（Claude Code；研究中）
+
+- Active owner：Claude Code。依 12/11 段規劃的下一步開稿。認領新草稿 `100_Todo/drafts/articles/2026-12-15_okinawa-january-family-guide.md`、研究筆記 `research/okinawa-january-family-2026-12-15.md`、新圖片資料夾 `public/images/articles/okinawa-january-family-guide/` 與本段交接；不改既有正式文章、元件或工作區其他未提交變更。
+- 依文章審核規則：完整草稿與手機預覽先給 wei96 看，明確說可以發布前不移入 `content/blog/`、不提交文章、不推送。
+
 ## 2026-12-12 美國村北谷飯店卡片檢查（Claude Code；檢查完成，待 wei96 決定是否替換）
 
 - Active owner：Claude Code。wei96「你開啟吧 用chrome」、「其他的也順便查一查」。認領 `content/blog/okinawa-american-village-family-guide.md`、`naha-family-stay-guide.md`、`onna-family-stay-guide.md`、`fukuoka-family-hotel-candidates.md` 的動態卡片段落與本段交接；未改任何檔案。
