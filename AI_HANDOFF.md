@@ -1,12 +1,13 @@
 # Okinawa Family Notes Live Handoff
 
-## 2026-12-15 沖繩 1 月親子攻略（Claude Code；草稿完成，待 wei96 審閱）
+## 2026-12-15 沖繩 1 月親子攻略（Claude Code；已發布，認領已釋出）
 
 - Active owner：Claude Code。依 12/11 段規劃的下一步開稿。認領新草稿 `100_Todo/drafts/articles/2026-12-15_okinawa-january-family-guide.md`、研究筆記 `research/okinawa-january-family-2026-12-15.md`、新圖片資料夾 `public/images/articles/okinawa-january-family-guide/` 與本段交接；不改既有正式文章、元件或工作區其他未提交變更。
 - 依文章審核規則：完整草稿與手機預覽先給 wei96 看，明確說可以發布前不移入 `content/blog/`、不提交文章、不推送。
 - 2026-12-15 草稿完成。研究筆記 `research/okinawa-january-family-2026-12-15.md`（全部 12/15 打開官方頁查核；查不到的列在筆記最後，文章不寫）。內容：氣象廳那霸 1 月平年值（17.3／19.8／14.9℃）與穿著；海水 22℃；賞鯨（BERRY 12、1 月未見不退費、送再搭券；1/4～2/28 加開班）；四個櫻花祭 2027 日期（八重岳 1/16～1/31 免費接駁、名護 1/30～31、今歸仁 1/30～2/7、八重瀨 1/25～2/7）；元旦開休表（美麗海、DMM 照常；兒童王國、那霸 OPA 1/1 休；首里城新春之宴 1/1～3）；1 月燈飾；海洋博週三部分開園；台北寒假 1/21～2/10、春節 2/4～2/10。名護市觀光協會頁面把今歸仁與八重岳日期寫反，文章以各主辦方為準。
 - 封面：本機 Codex（PowerShell 呼叫 `codex.exe`；Git Bash 讀不到該 exe）生 1536×1024 寒緋櫻步道背影家庭，裁 1600×900 JPG（約 366 KB）→ `public/images/articles/okinawa-january-family-guide/okinawa-january-family-cover.jpg`（未提交）；原圖在 `100_Todo/projects/2026-12-15_沖繩1月封面原圖/`。`content/image-sizes.json` 已有該封面一筆（未提交，發布時一起交）。
 - 檢查：暫放 `content/blog/` 跑 strict 稽核 0 重大、本篇無口吻提醒；`npm run build` 通過；本機 375px scrollWidth=375、1 個 h1、3 個表格不超寬、圖片皆載入、文內連結開新分頁。已移出 `content/blog/`。截圖 `100_Todo/projects/2026-12-15_沖繩1月預覽/`（不提交）。沒有放合作連結。
+- **已發布（2026-12-16）**：wei96 回覆「1、可以 2、要」。合作連結只沿用站內既有追蹤連結：賞鯨段 Klook 132053（aff_adid 1459937）與 KKday 20223（cid=27107），櫻花段 Klook 美麗海門票 1421（aff_adid 1362380），12/16 瀏覽器確認三個商品都可訂。KKday 八重岳賞櫻團 138328 已售罄且是舊年度日期，未採用。美麗海電子票句依門票文寫「可出示憑證直接入場、但不能取消」。草稿移到 `content/blog/okinawa-january-family-guide.md`，`date` 改 2026-12-16；`npm run build` 0 重大；本機 375px scrollWidth=375、3 個合作按鈕 target=_blank、rel 含 sponsored、placement=decision_cta、「本文含合作連結」只出現 1 次。
 
 ## 2026-12-12 美國村北谷飯店卡片檢查（Claude Code；美國村與訂房總覽頁都已替換發布，認領已釋出）
 
