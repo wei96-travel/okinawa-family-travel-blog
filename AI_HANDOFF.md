@@ -8,6 +8,7 @@
 - 封面：本機 Codex（PowerShell 呼叫 `codex.exe`；Git Bash 讀不到該 exe）生 1536×1024 寒緋櫻步道背影家庭，裁 1600×900 JPG（約 366 KB）→ `public/images/articles/okinawa-january-family-guide/okinawa-january-family-cover.jpg`（未提交）；原圖在 `100_Todo/projects/2026-12-15_沖繩1月封面原圖/`。`content/image-sizes.json` 已有該封面一筆（未提交，發布時一起交）。
 - 檢查：暫放 `content/blog/` 跑 strict 稽核 0 重大、本篇無口吻提醒；`npm run build` 通過；本機 375px scrollWidth=375、1 個 h1、3 個表格不超寬、圖片皆載入、文內連結開新分頁。已移出 `content/blog/`。截圖 `100_Todo/projects/2026-12-15_沖繩1月預覽/`（不提交）。沒有放合作連結。
 - **已發布（2026-12-16）**：wei96 回覆「1、可以 2、要」。合作連結只沿用站內既有追蹤連結：賞鯨段 Klook 132053（aff_adid 1459937）與 KKday 20223（cid=27107），櫻花段 Klook 美麗海門票 1421（aff_adid 1362380），12/16 瀏覽器確認三個商品都可訂。KKday 八重岳賞櫻團 138328 已售罄且是舊年度日期，未採用。美麗海電子票句依門票文寫「可出示憑證直接入場、但不能取消」。草稿移到 `content/blog/okinawa-january-family-guide.md`，`date` 改 2026-12-16；`npm run build` 0 重大；本機 375px scrollWidth=375、3 個合作按鈕 target=_blank、rel 含 sponsored、placement=decision_cta、「本文含合作連結」只出現 1 次。
+- 正式站 12/16 驗證：頁面、封面 200，canonical 正確，sitemap lastmod 2026-12-16，6 個站內連結 200。IndexNow 第一次 503（Bing 暫時無法連線），重送 200。Search Console 已要求建立索引（12/16）。
 
 ## 2026-12-12 美國村北谷飯店卡片檢查（Claude Code；美國村與訂房總覽頁都已替換發布，認領已釋出）
 
