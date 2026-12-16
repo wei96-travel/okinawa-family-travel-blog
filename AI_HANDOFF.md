@@ -8,7 +8,7 @@
 - 封面：本機 Codex（PowerShell 呼叫 `codex.exe`；Git Bash 讀不到該 exe）生 1536×1024 寒緋櫻步道背影家庭，裁 1600×900 JPG（約 366 KB）→ `public/images/articles/okinawa-january-family-guide/okinawa-january-family-cover.jpg`（未提交）；原圖在 `100_Todo/projects/2026-12-15_沖繩1月封面原圖/`。`content/image-sizes.json` 已有該封面一筆（未提交，發布時一起交）。
 - 檢查：暫放 `content/blog/` 跑 strict 稽核 0 重大、本篇無口吻提醒；`npm run build` 通過；本機 375px scrollWidth=375、1 個 h1、3 個表格不超寬、圖片皆載入、文內連結開新分頁。已移出 `content/blog/`。截圖 `100_Todo/projects/2026-12-15_沖繩1月預覽/`（不提交）。沒有放合作連結。
 
-## 2026-12-12 美國村北谷飯店卡片檢查（Claude Code；美國村已替換發布，訂房總覽頁待 wei96 決定）
+## 2026-12-12 美國村北谷飯店卡片檢查（Claude Code；美國村與訂房總覽頁都已替換發布，認領已釋出）
 
 - Active owner：Claude Code。wei96「你開啟吧 用chrome」、「其他的也順便查一查」。認領 `content/blog/okinawa-american-village-family-guide.md`、`naha-family-stay-guide.md`、`onna-family-stay-guide.md`、`fukuoka-family-hotel-candidates.md` 的動態卡片段落與本段交接；未改任何檔案。
 - Chrome 實看正式站（文章 38% 處）：Trip.com 動態卡片 `DB20836293` 輪播的是海堤青年旅館、北谷海濱平房別墅、Rana 北谷海濱公寓、Public Inn Okinawa 等，星等全顯示「undefined」，和親子讀者需求不合；房源由 Trip.com 決定，本站無法指定。
@@ -21,6 +21,7 @@
 - 福岡：wei96 選「保留但放文末當備選」。卡片本來就在 3 個飯店按鈕之後，只改小標與說明（`想看其他價位的福岡住宿`，註明會出現民宿與公寓、本站沒逐間核對兒童規定）。strict 稽核 0 重大問題；本機 375px 預覽 scrollWidth=375。wei96 12/15 回覆「可以」，並同意把 `trip-dynamic-hotel-banner.tsx` 的 fukuoka 說明縮成「房源由 Trip.com 自動輪播，空房和價格依入住日變動。」（只有這篇用 fukuoka 卡片）。`npm run build` 通過、0 重大問題；`updated` 未改。commit `735a6a9` 已推送；正式站驗證新小標、說明與卡片內文都已更新、3 個飯店按鈕仍在、canonical 正確、375px 無橫向捲動；IndexNow 回 200。美國村、訂房總覽頁仍待 wei96 決定。
 - 現成替代：`components/chatan-hotel-carousel.tsx`（`{{chatan_hotel_carousel}}`，11/2 `cc4207c` 前用過）列 Vessel、海灘塔、希爾頓、LeQu、希爾頓逸林 5 間親子取向飯店，用 `TrackedAffiliateLink`，GA4 記得到。建議把第 62 行換成它；待 wei96 同意後改、給手機預覽、再推。
 - **2026-12-15 美國村已替換**：wei96 回覆「美國村卡片換成北谷親子飯店輪播」。第 62 行 `{{trip_dynamic_hotel_banner:chatan}}` 改成 `{{chatan_hotel_carousel}}`，前一句說明改成「先列 5 間適合帶孩子的北谷飯店」。5 個 Trip.com 連結 12/15 皆 200。`npm run build` 0 重大問題；本機 390px scrollWidth=390、連結 target=_blank、rel 含 sponsored，截圖 `100_Todo/projects/2026-12-15_美國村飯店輪播預覽/390px.jpg`（不提交）。`updated` 未改（只換合作入口）。GA4 placement `american_village_hotel_carousel`，1/6 第二次判讀時一起看。訂房總覽頁 `/okinawa-family-trip-booking` 的那霸動態卡片仍待 wei96 決定。
+- **2026-12-16 訂房總覽頁已替換**：wei96「比照辦理」。總覽頁上方本來就有那霸 2、恩納 3、本部 3 間核對過的飯店卡，下方 `TripHotelAreaSelector`（那霸／恩納／美國村三個 Trip.com 動態卡）改成「美國村／北谷住宿」說明＋`ChatanHotelCarousel`（補上總覽頁原本缺的北谷）。`chatan-hotel-carousel.tsx` 加可選 `placement` 參數（預設仍是 `american_village_hotel_carousel`），總覽頁用 `booking_hub_chatan_carousel`，GA4 可分開看。`trip-hotel-area-selector.tsx` 已無人使用但未刪。`npm run build` 0 重大；本機 390px scrollWidth=390、頁面已無動態卡片 iframe，截圖 `100_Todo/projects/2026-12-15_美國村飯店輪播預覽/訂房總覽頁-390px.jpg`。
 
 ## 2026-12-11 合作入口成效判讀（GA4 affiliate_click）與後續規劃（Claude Code；判讀完成，認領已釋出）
 

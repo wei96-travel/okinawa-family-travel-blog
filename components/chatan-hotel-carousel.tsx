@@ -41,7 +41,11 @@ const hotels = [
   }
 ] as const;
 
-export function ChatanHotelCarousel() {
+type ChatanHotelCarouselProps = {
+  placement?: string;
+};
+
+export function ChatanHotelCarousel({ placement = "american_village_hotel_carousel" }: ChatanHotelCarouselProps = {}) {
   const [activeIndex, setActiveIndex] = useState(0);
   const hotel = hotels[activeIndex];
 
@@ -68,7 +72,7 @@ export function ChatanHotelCarousel() {
   }
 
   return (
-    <section aria-label="美國村親子飯店快速比較" data-affiliate-placement="american_village_hotel_carousel">
+    <section aria-label="美國村親子飯店快速比較" data-affiliate-placement={placement}>
       <div className="flex items-baseline justify-between gap-4">
         <div>
           <p className="text-sm font-bold text-[#34302b]">美國村親子飯店快速比較</p>
@@ -88,7 +92,7 @@ export function ChatanHotelCarousel() {
           href={hotel.href}
           itemName={`${hotel.name}｜美國村飯店輪播`}
           network="Trip.com"
-          placement="american_village_hotel_carousel"
+          placement={placement}
           rel="sponsored noreferrer"
           variant="cta"
         >

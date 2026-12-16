@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { AffiliateDisclosureNotice } from "@/components/affiliate-disclosure-notice";
 import { AffiliateServiceLink } from "@/components/affiliate-service-link";
-import { TripHotelAreaSelector } from "@/components/trip-hotel-area-selector";
+import { ChatanHotelCarousel } from "@/components/chatan-hotel-carousel";
 
 export const metadata: Metadata = {
   title: "沖繩親子旅行怎麼訂｜住宿、租車、票券與用品整理",
@@ -333,7 +333,20 @@ export default function OkinawaFamilyTripBookingPage() {
               ))}
             </div>
             <div className="mt-8 border-y border-[#e2d4bf] bg-white px-2 py-6 sm:px-7 sm:py-8">
-              <TripHotelAreaSelector />
+              <p className="text-sm font-semibold text-[#9a6b43]">美國村／北谷住宿</p>
+              <p className="mt-2 max-w-2xl text-sm leading-7 text-[#5f594f]">
+                想住中部、晚上走路吃飯或在海邊看日落，可以從這 5 間開始比。停車、同床和早餐規定整理在
+                <Link
+                  className="font-semibold text-[#694624] underline decoration-[#d7c7af] underline-offset-4"
+                  href="/blog/okinawa-american-village-family-guide"
+                >
+                  美國村親子攻略
+                </Link>
+                。
+              </p>
+              <div className="mt-5">
+                <ChatanHotelCarousel placement="booking_hub_chatan_carousel" />
+              </div>
             </div>
           </div>
         </section>
