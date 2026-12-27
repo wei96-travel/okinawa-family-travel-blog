@@ -1,11 +1,11 @@
 # Okinawa Family Notes Live Handoff
 
-## 2026-12-27 福岡 1 月親子攻略＋4 天行程文改寫（Claude Code；行程文已發布；1 月攻略草稿完成，待 wei96 審閱）
+## 2026-12-27 福岡 1 月親子攻略＋4 天行程文改寫（Claude Code；兩篇都已發布，認領已釋出）
 
 - Active owner：Claude Code。wei96「一起寫」（A 福岡 1 月攻略、B 4 天行程文改寫）。
 - B 已發布：`fukuoka-family-4-days-itinerary` 標題改「福岡親子 4 天 3 夜行程怎麼排？住同一間 3 晚，市區、海邊各一天，最後一天留白」，描述加「4 日 3 夜」；開頭改每日行程表（主行程／下雨備案），補 3 題常見問題、年末年始休館提醒連 12 月攻略；12/27 官網確認動植物園 9:00–17:00、週一休園，已補。`updated: "2026-12-27"`；建置第一次 Next 內部 TypeError，重跑成功、0 重大；本機 375px scrollWidth=375。
 - A 草稿完成：`100_Todo/drafts/articles/2026-12-27_fukuoka-january-family-guide.md`（slug `fukuoka-january-family-guide`），封面 `public/images/articles/fukuoka-january-family-guide/fukuoka-january-family-cover.jpg`（Codex 生成，原圖在 `100_Todo/projects/2026-12-27_福岡1月封面原圖/`），`content/image-sizes.json` 已含封面尺寸（未提交）。事實表 `research/fukuoka-january-family-2026-12-27.md`（未提交），12/27 抽查地下鐵家庭票 700 日圓、十日惠比須 1/8–1/11、福岡塔新年燈飾 1/1–1/11、動植物園 1/4 休園與猴山露天風呂皆與官網一致。能古島 1 月不是油菜花季（官網 3 月上旬–4 月中旬），文中寫在 FAQ。暫放 content/blog 建置 0 重大、375px scrollWidth=375，已移回草稿。沒有放合作連結。
-- 發布時：date 改發布日，提交文章、封面、image-sizes.json、事實表與交接；送 IndexNow 與 Search Console。
+- **A 已發布（2026-12-28）**：wei96「1、可以 2、好」。`content/blog/fukuoka-january-family-guide.md`，date 2026-12-28。新增「1 月住哪一區比較方便」段：沿用 Trip.com 三間飯店連結（Allianceid/SID 不變），trip_sub1 改 `blog_fukuoka_january_hotel_nikko/solaria/hilton` 以便分辨來源；12/28 三個連結皆 200。福岡站內沒有 Klook／KKday 連結，未新增。修掉「搭 JR 或地鐵去太宰府」錯句。建置 0 重大；本機 375px scrollWidth=375、3 個按鈕 decision_cta／sponsored／_blank、合作說明 1 次。
 
 ## 2026-12-27 北谷煙火改寫＋福岡選題資料＋1 月攻略成效（Claude Code；已發布，認領已釋出）
 
