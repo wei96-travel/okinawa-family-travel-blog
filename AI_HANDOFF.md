@@ -1,5 +1,11 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-27 福岡 1 月親子攻略＋4 天行程文改寫（Claude Code；行程文已發布；1 月攻略研究中）
+
+- Active owner：Claude Code。wei96「一起寫」（A 福岡 1 月攻略、B 4 天行程文改寫）。
+- B 已發布：`fukuoka-family-4-days-itinerary` 標題改「福岡親子 4 天 3 夜行程怎麼排？住同一間 3 晚，市區、海邊各一天，最後一天留白」，描述加「4 日 3 夜」；開頭改每日行程表（主行程／下雨備案），補 3 題常見問題、年末年始休館提醒連 12 月攻略；12/27 官網確認動植物園 9:00–17:00、週一休園，已補。`updated: "2026-12-27"`；建置第一次 Next 內部 TypeError，重跑成功、0 重大；本機 375px scrollWidth=375。
+- A 研究中：事實表 `research/fukuoka-january-family-2026-12-27.md`（子代理撰寫中）。草稿完成後交 wei96 審閱，核可前不放進 content/blog。
+
 ## 2026-12-27 北谷煙火改寫＋福岡選題資料＋1 月攻略成效（Claude Code；已發布，認領已釋出）
 
 - 原 Active owner：Claude Code（已釋出）。wei96「全部一起」。
