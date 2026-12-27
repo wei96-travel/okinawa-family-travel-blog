@@ -1,5 +1,14 @@
 # Okinawa Family Notes Live Handoff
 
+## 2026-12-27 北谷煙火改寫＋福岡選題資料＋1 月攻略成效（Claude Code；已發布，認領已釋出）
+
+- 原 Active owner：Claude Code（已釋出）。wei96「全部一起」。
+- 北谷煙火：北谷 DO 首頁、12 月花火頁、`https://www.chatan-do.com/event-cal/2027/01/`（寫「イベント情報はありません」）查過，1 月未公布；12 月最後一場 12/26，跨年元旦無施放。美國村文標題改「12 月場次已結束，2027 年 1 月日期還沒公布」，內文附 1 月行事曆連結；12 月攻略煙火條加註已結束。兩篇 `updated: "2026-12-27"`；`npm run build` 0 重大。
+- Search Console（28 天，到 12/25）福岡查詢 75 列、341 曝光：「4 日 3 夜／4 天 3 夜」一群約 150 曝光，由 `fukuoka-family-4-days-itinerary` 接（168 曝光、排名 7.9）；12 月攻略 141 曝光、8.0；親子景點 46.3、親子飯店 54.2 很弱；另有「福岡 年末年始」5 曝光、4.2。
+- 沖繩 1 月攻略：已收錄，407 曝光、18 點擊、平均 8.2；「沖繩1月適合去嗎」排 59.5。
+- Bing 網站管理員在 Chrome 顯示未登入，AI Performance 沒讀到，待 wei96 登入後再看。
+- 下一步：福岡選題交 wei96 決定（見回覆）；1/5 再查北谷 1 月煙火；1/6 兒童王國改回一般時間＋合作入口第二次判讀。
+
 ## 2026-12-15 沖繩 1 月親子攻略（Claude Code；已發布，認領已釋出）
 
 - Active owner：Claude Code。依 12/11 段規劃的下一步開稿。認領新草稿 `100_Todo/drafts/articles/2026-12-15_okinawa-january-family-guide.md`、研究筆記 `research/okinawa-january-family-2026-12-15.md`、新圖片資料夾 `public/images/articles/okinawa-january-family-guide/` 與本段交接；不改既有正式文章、元件或工作區其他未提交變更。
