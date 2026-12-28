@@ -8,13 +8,13 @@
 - 1 月攻略（沖繩 12/15、福岡 12/27）尚未出現在引用清單。查詢樣本只列 3 筆：玉泉洞停留時間 26、12月沖繩 8、美麗海水族館 停留時間 7。
 - 下次：1/6 前後再看 1 月攻略是否被引用；12 月攻略引用會在 1 月掉，1 月攻略要接上。
 
-## 2026-12-28 1 月攻略補近三年實測＋沖繩 2 月親子攻略（Claude Code；實測已發布；2 月攻略草稿待 wei96 審閱）
+## 2026-12-28 1 月攻略補近三年實測＋沖繩 2 月親子攻略（Claude Code；全部已發布，認領已釋出）
 
 - Active owner：Claude Code。wei96 問「天氣部分是到 2020 年？」後回「全部一起」。
 - 平年值 1991–2020 是氣象廳現行基準（每 10 年更新），保留；另補氣象廳月統計 2024–2026 年 1 月實測表：那霸平均 16.8–17.9°C、當月最低 11.0–12.0°C；福岡平均 6.8–8.3°C、2025 年 -2.1°C、2026 年 -0.4°C（近兩年清晨都到零下，文中粗體提醒）。
 - 沖繩 1 月攻略：開頭先給答案加「1 月適合帶孩子去沖繩，只要行程不以玩水為主」，常見問題第一題補「1 月適合帶孩子去沖繩嗎？」（對應「沖繩1月適合去嗎」排 59.5）；`updated: "2026-12-28"`。福岡 1 月攻略當天發布，不加 updated。
 - 實測 commit `b91c550`，兩篇正式站已看到新表，IndexNow 皆 200。
-- 沖繩 2 月攻略：草稿 `100_Todo/drafts/articles/2026-12-28_okinawa-february-family-guide.md`、封面 `public/images/articles/okinawa-february-family-guide/okinawa-february-family-cover.jpg`（Codex 生成，原圖在 `100_Todo/projects/2026-12-28_沖繩2月封面原圖/`）、事實表 `research/okinawa-february-family-2026-12-28.md`，三者都還沒提交。375px 預覽與 `--strict` 已過（重大問題 0），暫放檔已移除、image-sizes.json 已還原。等 wei96 核可才移進 content/blog 發布；不要搶先發。
+- 沖繩 2 月攻略：草稿 `100_Todo/drafts/articles/2026-12-28_okinawa-february-family-guide.md`、封面 `public/images/articles/okinawa-february-family-guide/okinawa-february-family-cover.jpg`（Codex 生成，原圖在 `100_Todo/projects/2026-12-28_沖繩2月封面原圖/`）、事實表 `research/okinawa-february-family-2026-12-28.md`，三者都還沒提交。375px 預覽與 `--strict` 已過（重大問題 0），暫放檔已移除、image-sizes.json 已還原。12/28 wei96 回「動作」核可，已發布為 `content/blog/okinawa-february-family-guide.md`。
   - 已自己抽查官方原文：住宿稅施行 2027/2/1、2%、上限 2,000 円；那霸櫻花滿開平年值 2/4；Berry 加班船 1/4–2/28、12・1 月不退費改送再搭券；DeNA 小學生簽名會 2/7、2/14；兒童王國 15 歲以下免費；VISIT OKINAWA 2 月頁寫 February is peak whale-watching season。
   - 推算未經官方逐日公告：海洋博 2 月週三部分開園（2/3、10、17、24）、228 連假 3/1 補假。1/20 前後再查八重瀨臨時停車、海洋博 2 月日曆、阪神／巨人春訓官網。
 
