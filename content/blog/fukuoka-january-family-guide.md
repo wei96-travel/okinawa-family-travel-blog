@@ -38,6 +38,16 @@ coverCreditText: "本站 AI 生成情境示意圖"
 | 降水量 | 74.4 mm |
 | 日照時數 | 104.1 小時 |
 
+平年值是 30 年的平均，氣象廳每 10 年更新一次。近三年 1 月實際量到的數字和平年值差不到 1.5°C：
+
+| 年份 | 平均氣溫 | 白天最高平均 | 早晚最低平均 | 當月最低 | 降水量 |
+| --- | --- | --- | --- | --- | --- |
+| 2024 年 1 月 | 8.3°C | 11.6°C | 5.0°C | 0.2°C | 80.5 mm |
+| 2025 年 1 月 | 6.8°C | 10.4°C | 3.8°C | -2.1°C | 34.5 mm |
+| 2026 年 1 月 | 7.1°C | 10.8°C | 3.6°C | -0.4°C | 14.0 mm |
+
+**近兩年 1 月的清晨都出現過零下**，早上出門或搭早班機的日子，孩子的帽子、手套一定要帶。降水量每年差很多，從十幾毫米到八十毫米都有，行程裡還是要留一個室內備案。
+
 市區偶爾會飄雪，但很少積雪。1 月的風比 12 月稍大，平均風速每秒 3.2 公尺，在海邊或福岡塔一帶會覺得更冷。
 
 建議的衣物：
@@ -204,7 +214,7 @@ coverCreditText: "本站 AI 生成情境示意圖"
 
 ## 資料來源與更新時間
 
-- 氣溫與降水：[氣象廳 福岡站平年值](https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_ym.php?prec_no=82&block_no=47807)
+- 氣溫與降水：[氣象廳 福岡站平年值](https://www.data.jma.go.jp/obd/stats/etrn/view/nml_sfc_ym.php?prec_no=82&block_no=47807)；近三年實測：氣象廳福岡月統計 [2024 年](https://www.data.jma.go.jp/obd/stats/etrn/view/monthly_s1.php?prec_no=82&block_no=47807&year=2024&month=&day=&view=)、[2025 年](https://www.data.jma.go.jp/obd/stats/etrn/view/monthly_s1.php?prec_no=82&block_no=47807&year=2025&month=&day=&view=)、[2026 年](https://www.data.jma.go.jp/obd/stats/etrn/view/monthly_s1.php?prec_no=82&block_no=47807&year=2026&month=&day=&view=)
 - 麵包超人博物館：[利用案內](https://www.fukuoka-anpanman.jp/guide/)、[年末年始營業公告](https://www.fukuoka-anpanman.jp/news/article/iqqctveqj7j9ucl5.html)
 - 福岡市動植物園：[利用案內](https://zoo.city.fukuoka.lg.jp/general/)、[1/4 休園公告](https://zoo.city.fukuoka.lg.jp/information/detail/1398)、[新春抽獎](https://zoo.city.fukuoka.lg.jp/information/detail/1399)、[猴山露天風呂](https://zoo.city.fukuoka.lg.jp/events/detail/2686)
 - 福岡市科學館：[利用案內](https://www.fukuokacity-kagakukan.jp/use/)、[年末年始開館公告](https://www.fukuokacity-kagakukan.jp/news/2026/11/Openinghours.html)

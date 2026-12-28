@@ -2,6 +2,7 @@
 title: "2027 年 1 月沖繩親子怎麼玩？白天約 20°C 帶外套，賞鯨正旺、1/16 起看櫻花"
 description: "2027 年 1 月帶孩子去沖繩：那霸平均最高約 20°C、海水約 22°C，要帶防風外套；1 月是賞鯨季，寒緋櫻祭從 1/16 本部八重岳開始，1/30～31 四個櫻花祭同一個週末。整理元旦哪些景點休息、燈飾與親子行程排法。"
 date: "2026-12-16"
+updated: "2026-12-28"
 category: "沖繩行程"
 tags: ["1 月沖繩", "沖繩 1 月親子", "沖繩櫻花", "沖繩賞鯨", "沖繩冬天親子自由行"]
 coverImage: "/images/articles/okinawa-january-family-guide/okinawa-january-family-cover.jpg"
@@ -10,7 +11,7 @@ coverCaption: "沖繩的櫻花是深粉紅色的寒緋櫻，1 月下旬起陸續
 coverCreditText: "本站 AI 生成情境示意圖"
 ---
 
-**先給答案：1 月的沖繩白天大約 20°C，海風一吹會冷，全家都要帶防風外套。這個月有兩個季節限定的主角：一是賞鯨，1 月正是季節中段；二是寒緋櫻，櫻花祭從 1 月 16 日本部八重岳開始，1 月 30、31 日這個週末四個櫻花祭同時在辦。元旦前後則要注意，兒童王國和部分商場 1 月 1 日休息。**
+**先給答案：1 月適合帶孩子去沖繩，只要行程不以玩水為主。白天大約 20°C，海風一吹會冷，全家都要帶防風外套。這個月有兩個季節限定的主角：一是賞鯨，1 月正是季節中段；二是寒緋櫻，櫻花祭從 1 月 16 日本部八重岳開始，1 月 30、31 日這個週末四個櫻花祭同時在辦。元旦前後則要注意，兒童王國和部分商場 1 月 1 日休息。**
 
 | 出發時間 | 這段期間的重點 | 要注意 |
 | --- | --- | --- |
@@ -24,6 +25,16 @@ coverCreditText: "本站 AI 生成情境示意圖"
 ## 1 月沖繩會冷嗎？白天約 20°C，風是重點
 
 日本氣象廳的那霸平年值（1991～2020 年）中，1 月平均氣溫 17.3°C，平均最高 19.8°C、平均最低 14.9°C。這是一整年最涼的月份，但和台灣北部的寒流天不一樣，白天有太陽時穿長袖就夠。
+
+平年值是 30 年的平均，氣象廳每 10 年更新一次。近三年 1 月實際量到的數字和平年值差不到 1°C：
+
+| 年份 | 平均氣溫 | 白天最高平均 | 早晚最低平均 | 當月最低 | 降水量 |
+| --- | --- | --- | --- | --- | --- |
+| 2024 年 1 月 | 17.9°C | 20.7°C | 15.3°C | 12.0°C | 43.0 mm |
+| 2025 年 1 月 | 16.8°C | 19.4°C | 14.5°C | 11.0°C | 95.5 mm |
+| 2026 年 1 月 | 17.1°C | 20.0°C | 14.5°C | 11.5°C | 50.0 mm |
+
+最冷的早晚大約 11～12°C，寒流來時清晨會比平均冷一截，外套不要只帶薄的。
 
 沖繩官方旅遊網站提醒，1 月的風可能很冷，建議帶外套或刷毛外套。帶孩子出門時，這幾樣比厚羽絨更實用：
 
@@ -131,6 +142,10 @@ coverCreditText: "本站 AI 生成情境示意圖"
 
 ## 常見問題
 
+### 1 月適合帶孩子去沖繩嗎？
+
+適合，特別是想看鯨魚、櫻花，或怕熱、怕曬的家庭。白天約 20°C，走景點不會流汗，賞鯨和寒緋櫻也只有這個季節看得到。比較不適合以玩水、浮潛為主的行程：海水約 22°C，下水要穿防寒衣。
+
 ### 1 月去沖繩，孩子要帶羽絨外套嗎？
 
 通常不用。那霸 1 月平均最高約 20°C、最低約 15°C，帶一件防風外套和長袖、長褲比較實用。搭船賞鯨、晚上看燈飾時風大，可以再加一件連帽外層。
@@ -149,7 +164,7 @@ coverCreditText: "本站 AI 生成情境示意圖"
 
 ## 資料來源與更新時間
 
-- [日本氣象廳：那霸平年值（1991～2020）](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=91&block_no=47936&year=&month=&day=&view=)
+- [日本氣象廳：那霸平年值（1991～2020）](https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=91&block_no=47936&year=&month=&day=&view=)；近三年實測：日本氣象廳那霸月統計 [2024 年](https://www.data.jma.go.jp/obd/stats/etrn/view/monthly_s1.php?prec_no=91&block_no=47936&year=2024&month=&day=&view=)、[2025 年](https://www.data.jma.go.jp/obd/stats/etrn/view/monthly_s1.php?prec_no=91&block_no=47936&year=2025&month=&day=&view=)、[2026 年](https://www.data.jma.go.jp/obd/stats/etrn/view/monthly_s1.php?prec_no=91&block_no=47936&year=2026&month=&day=&view=)
 - [VISIT OKINAWA JAPAN：1 月的沖繩](https://visitokinawajapan.com/plan-your-trip/when-to-visit-climate-seasons/okinawa-january/)
 - [VISIT OKINAWA JAPAN：沖繩賞鯨](https://visitokinawajapan.com/travel-inspiration/whale-watching-in-okinawa/)
 - [Marine Club Berry 那霸店賞鯨方案（Activity Japan）](https://activityjapan.com/publish/plan/38736)
@@ -169,4 +184,4 @@ coverCreditText: "本站 AI 生成情境示意圖"
 - [臺北市政府教育局：115 學年度學期假期行事簡曆](https://www-ws.gov.taipei/Download.ashx?u=LzAwMS9VcGxvYWQvMzQyL3JlbGZpbGUvMjk5NTIvOTY3NTM0Ni84NDNlNTEyNS0wMzc2LTQ2MzEtYTc1Yy0zNjdkMTk2YzExMzAucGRm&n=6Ie65YyX5biC5pS%2F5bqc5pWZ6IKy5bGA5omA5bGs5ZCE57Sa5a245qChMTE15a245bm05bqm5a245qCh5a245pyf6KGM5LqL57Ch5puGLnBkZg%3D%3D&icon=..pdf)
 - [行政院人事行政總處：116 年辦公日曆表](https://www.dgpa.gov.tw/information?pid=12983&uid=82)
 
-資料查核日：2026 年 12 月 15 日。活動日期、營業時間、票價、出航與天候安排都可能調整，出發前請以主辦方和所選方案的最新公告為準。
+資料查核日：2026 年 12 月 15 日；12 月 28 日補近三年 1 月實測氣溫。活動日期、營業時間、票價、出航與天候安排都可能調整，出發前請以主辦方和所選方案的最新公告為準。
